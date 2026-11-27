@@ -84,7 +84,7 @@ nav .btn{min-height:40px;padding:0 18px;font-size:14px}
 .toast{position:absolute;right:6%;top:46%;background:#fff;color:#07090c;border-radius:14px;padding:12px 16px;font:600 13px Inter;box-shadow:0 20px 40px rgba(0,0,0,.4);display:flex;gap:10px;align-items:center;animation:bob 4s ease-in-out infinite;z-index:2}
 .toast i{width:28px;height:28px;border-radius:50%;background:var(--c1);display:grid;place-items:center;font-style:normal}
 @keyframes bob{50%{transform:translateY(-10px)}}
-@media(max-width:760px){.mock .body{grid-template-columns:1fr}.side{display:none}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.split{grid-template-columns:1fr}.toast{display:none}}
+@media(max-width:760px){.stage{perspective:none;margin-top:44px}.mock{transform:none!important;border-radius:16px}.mock .body{grid-template-columns:1fr;min-height:0}.main{padding:12px}.kpi b{font-size:20px}.lead{font-size:12px}.hero{padding-top:120px}.hero .lede{font-size:16px}.cta .btn{width:100%;max-width:340px}.side{display:none}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.split{grid-template-columns:1fr}.toast{display:none}}
 /* marquee */
 .marq{border-block:1px solid var(--line);padding:22px 0;overflow:hidden;background:var(--bg2)}
 .marq .track{display:flex;gap:48px;width:max-content;animation:scrollx 40s linear infinite}
@@ -94,9 +94,11 @@ nav .btn{min-height:40px;padding:0 18px;font-size:14px}
 /* counters */
 .counts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:22px;overflow:hidden}
 .counts div{background:var(--bg);padding:30px 24px}
-.counts b{display:block;font:800 clamp(38px,5vw,60px)/1 "Inter Tight";letter-spacing:-.03em;margin-bottom:10px}
+.counts b{display:block;font:800 clamp(28px,4.6vw,60px)/1.05 "Inter Tight";letter-spacing:-.03em;margin-bottom:10px;white-space:nowrap}
 .counts span{color:var(--mut);font-size:15px}
-@media(max-width:760px){.counts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.counts small{font-size:.5em;letter-spacing:0}
+@media(max-width:980px){.counts{grid-template-columns:repeat(2,minmax(0,1fr))}.counts div{padding:22px 16px}.counts span{font-size:14px}}
+@media(max-width:340px){.counts{grid-template-columns:1fr}}
 /* gallery */
 .gal{overflow:hidden;padding:10px 0 30px;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
 .gal .track{display:flex;gap:26px;width:max-content;animation:scrollx 55s linear infinite;perspective:1400px}
@@ -174,6 +176,7 @@ nav .btn{min-height:40px;padding:0 18px;font-size:14px}
 .pbox{border-radius:28px;padding:34px;background:linear-gradient(var(--card),var(--card)) padding-box,var(--grad) border-box;border:1.5px solid transparent;position:relative;overflow:hidden;box-shadow:0 40px 100px rgba(139,107,255,.18)}
 .pbox::before{content:"";position:absolute;width:340px;height:340px;right:-120px;top:-140px;border-radius:50%;background:var(--c3);filter:blur(80px);opacity:.35}
 .pbox .amt{font:800 clamp(52px,7vw,80px)/1 "Inter Tight";letter-spacing:-.04em;margin:18px 0 6px}
+.pbox .onw{font:600 20px Inter;color:var(--mut);letter-spacing:0}
 .pbox small{color:var(--mut);font-size:15px}
 .chips{display:flex;flex-wrap:wrap;gap:10px}
 .chip{padding:10px 14px;border-radius:12px;background:var(--card);border:1px solid var(--line);font-weight:600;font-size:14px;transition:transform .2s,border-color .2s}
@@ -235,6 +238,16 @@ footer{border-top:1px solid var(--line);padding:26px max(5vw,16px);color:var(--m
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .wa{position:fixed;right:18px;bottom:18px;z-index:40;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(37,211,102,.4)}
 .wa svg{width:30px;height:30px;fill:#fff}
+@media(max-width:600px){.band{padding:56px 18px}h2{font-size:clamp(32px,9vw,44px)}.lede{font-size:16px;margin-bottom:28px}.pbox,.plan{padding:24px;border-radius:22px}.pbox .amt{font-size:clamp(44px,13vw,60px)}.plan .big b{font-size:44px}.tile{padding:22px;min-height:180px}.case{padding:22px;border-radius:24px}.final h2{font-size:clamp(56px,18vw,90px)}.wa{width:52px;height:52px;right:14px;bottom:14px}.toggle button{padding:0 16px}.demo{width:84vw}.view{height:270px}.gal .track{gap:16px}nav{top:10px;padding:6px 6px 6px 12px}}
+.trust{margin-top:clamp(56px,8vw,110px);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.4fr);gap:clamp(28px,5vw,64px);align-items:start}
+@media(max-width:900px){.trust{grid-template-columns:1fr}}
+.tgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:560px){.tgrid{grid-template-columns:1fr}}
+.tc2{padding:22px;border-radius:20px;background:var(--card);border:1px solid var(--line);position:relative;overflow:hidden;transition:transform .3s,border-color .3s}
+.tc2:hover{transform:translateY(-4px);border-color:#3a434f}
+.tc2::before{content:"";position:absolute;width:180px;height:180px;border-radius:50%;right:-60px;top:-70px;background:var(--k);filter:blur(50px);opacity:.3}
+.tc2 .ic{margin-bottom:16px;background:color-mix(in srgb,var(--k) 22%,transparent);border-color:color-mix(in srgb,var(--k) 45%,transparent)}
+.tc2 h3{font-size:18px}.tc2 p{color:var(--mut);font-size:14px;margin:0}
 /* reveal */
 .rv{opacity:0;transform:translateY(60px) scale(.97);filter:blur(6px);transition:opacity 1s cubic-bezier(.2,.8,.2,1),transform 1s cubic-bezier(.2,.8,.2,1),filter 1s}
 .rv.in{opacity:1;transform:none;filter:none}
@@ -286,10 +299,22 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 <section class="band"><div class="wrap">
 <div class="counts rv" id="counts">
-<div><b class="gt" data-to="30000" data-pre="₹">₹0</b><span>Custom website with admin panel</span></div>
-<div><b class="gt" data-to="4">0</b><span>Branches running daily on our CRM</span></div>
-<div><b class="gt" data-to="24" data-suf="/7">0</b><span>Ad leads captured, no manual entry</span></div>
-<div><b class="gt" data-to="15" data-pre="7–" data-suf=" days">0</b><span>Typical time to launch a website</span></div>
+<div><b class="gt" data-to="30000" data-pre="₹">₹30,000</b><span>Custom website with admin panel</span></div>
+<div><b class="gt" data-to="30" data-suf=" days">30<small> days</small></b><span>Free support after every launch</span></div>
+<div><b class="gt" data-to="24" data-suf="/7">24<small>/7</small></b><span>Ad leads captured, no manual entry</span></div>
+<div><b class="gt" data-to="15" data-pre="7–" data-suf=" days">7–15<small> days</small></b><span>Typical time to launch a website</span></div>
+</div>
+<div class="trust">
+<div class="trust-hd rv"><span class="pill"><i></i>Why businesses trust us</span><h2 style="margin-top:18px">Grow with a team<br>you can <span class="gt">trust</span></h2>
+<p class="lede" style="margin-bottom:0">An expert team of designers and developers works on every project, from the first sketch to the day your first lead comes in, and after.</p></div>
+<div class="tgrid">
+<div class="tc2 rv" style="--k:var(--c1)"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5M15 15c3 0 6 1.5 6 4.5"/></svg></div><h3>Expert team on every project</h3><p>Designers, developers and marketers work together on your site, CRM and ads.</p></div>
+<div class="tc2 rv" style="--k:var(--c2)"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div><h3>Transparent pricing</h3><p>Fixed prices written upfront. No hidden charges, no surprise bills.</p></div>
+<div class="tc2 rv" style="--k:var(--c3)"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 12l3 3 5-6"/></svg></div><h3>Your approval at every step</h3><p>You see and approve the design before coding, and nothing goes live without your yes.</p></div>
+<div class="tc2 rv" style="--k:var(--c4)"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div><h3>Built for growth</h3><p>Every site and CRM is made to bring leads and sales, and we keep improving it with you.</p></div>
+<div class="tc2 rv" style="--k:#25d366"><div class="ic"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-13 8l-5 1 1-5a9 9 0 1 1 17-4z"/></svg></div><h3>Direct WhatsApp support</h3><p>Talk directly to the people building your project, with quick replies.</p></div>
+<div class="tc2 rv" style="--k:var(--c5)"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>On-time delivery</h3><p>A clear timeline before we start, with regular updates until launch.</p></div>
+</div>
 </div>
 </div></section>
 
@@ -367,7 +392,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 </div>
 <div class="pbox rv">
 <span class="pill"><i></i>CRM service</span>
-<div class="amt gt">₹50,000<span style="font-size:22px;color:var(--mut);-webkit-text-fill-color:var(--mut)"> onwards</span></div>
+<div class="amt"><span class="gt">₹50,000</span> <span class="onw">onwards</span></div>
 <small>One-time setup for your business</small>
 <ul class="ticks" style="margin-top:24px">
 <li>Your own secure CRM, a login for every caller</li>
@@ -442,7 +467,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 // headline words
 const h=document.getElementById('h1');const words=h.textContent.trim().split(' ');
-h.innerHTML=words.map((w,i)=>`<span class="w${i>=3?' gt':''}" style="animation-delay:${.08+i*.09}s">${esc(w)}</span>`).join(' ');
+h.innerHTML=words.map((w,i)=>`<span class="w${i>=3?' gt':''}" style="animation-delay:${.08+i*.09}s">${esc(w)}</span>`+(i===2?'<br>':' ')).join('');
 // marquee
 const tech=['HTML5','CSS3','JavaScript','React.js','Next.js','Tailwind CSS','Node.js','Express','Python','PHP','Laravel','MongoDB','MySQL','PostgreSQL','Google Apps Script','Meta Lead Ads','WhatsApp API','Google Ads'];
 const mq=tech.map(t=>`<span>${esc(t)}</span>`).join('');document.getElementById('marq').innerHTML=mq+mq;
@@ -468,7 +493,7 @@ const setP=k=>{const v=P[k];for(const id of['wp','wu','cp','cu'])document.getEle
 bm.addEventListener('click',()=>setP('m'));by.addEventListener('click',()=>setP('y'));
 // counters
 const fmt=n=>n.toLocaleString('en-IN');
-const runCount=el=>{const to=+el.dataset.to,pre=el.dataset.pre||'',suf=el.dataset.suf||'';if(reduce){el.textContent=pre+fmt(to)+suf;return}const t0=performance.now(),dur=1600;const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,3);el.textContent=pre+fmt(Math.round(to*e))+suf;if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const runCount=el=>{const to=+el.dataset.to,pre=el.dataset.pre||'',suf=el.dataset.suf||'';if(reduce){el.innerHTML=esc(pre+fmt(to))+(suf?`<small>${esc(suf)}</small>`:'');return}const t0=performance.now(),dur=1600;const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,3);el.innerHTML=esc(pre+fmt(Math.round(to*e)))+(suf?`<small>${esc(suf)}</small>`:'');if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
 const cEls=document.querySelectorAll('#counts b');
 // reveal
 const rv=document.querySelectorAll('.rv');
@@ -479,7 +504,7 @@ setTimeout(()=>{rv.forEach(el=>{if(!el.classList.contains('in')){el.classList.ad
 }else{rv.forEach(el=>el.classList.add('in'));cEls.forEach(runCount)}
 // hero mock flattens on scroll
 const mock=document.getElementById('mock');
-if(!reduce){let tk=false;const upd=()=>{const r=mock.getBoundingClientRect(),vh=innerHeight;const p=Math.min(1,Math.max(0,(vh-r.top)/(vh*.9)));mock.style.transform=`rotateX(${28*(1-p)}deg) scale(${.92+.08*p})`;tk=false};addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(upd)}},{passive:true});upd();}
+if(!reduce&&innerWidth>760){let tk=false;const upd=()=>{const r=mock.getBoundingClientRect(),vh=innerHeight;const p=Math.min(1,Math.max(0,(vh-r.top)/(vh*.9)));mock.style.transform=`rotateX(${28*(1-p)}deg) scale(${.92+.08*p})`;tk=false};addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(upd)}},{passive:true});upd();}
 }
 </script>
 </body>
