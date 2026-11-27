@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Threadline Streetwear · Demo design</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}body{margin:0;background:#f1ede6;color:#141210;font:15px/1.55 Archivo,sans-serif;overflow-x:clip}a{color:inherit;text-decoration:none}
+.bar{background:#141210;color:#f1ede6;overflow:hidden;white-space:nowrap;padding:9px 0;font-weight:600;font-size:13px}
+.bar div{display:inline-block;animation:mq 22s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+nav{display:flex;align-items:center;justify-content:space-between;padding:18px 4vw;gap:20px;border-bottom:1.5px solid #141210}
+.brand{font:400 34px Anton,sans-serif;letter-spacing:.02em}nav .l{display:flex;gap:26px;font-weight:600;font-size:14px}nav .r{display:flex;gap:18px;font-weight:600;font-size:14px}
+@media(max-width:800px){nav .l{display:none}}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;border-bottom:1.5px solid #141210;min-height:620px}
+.hero .t{padding:50px 4vw;display:flex;flex-direction:column;justify-content:space-between;border-right:1.5px solid #141210;gap:30px}
+.hero h1{font:400 clamp(90px,14vw,200px)/.82 Anton,sans-serif;margin:0;letter-spacing:-.01em}.hero h1 span{color:#e3342b;display:block}
+.hero p{max-width:360px;font-size:17px;margin:0}
+.btn{display:inline-block;background:#141210;color:#f1ede6;padding:16px 28px;font-weight:700;font-size:14px;letter-spacing:.06em}
+.hero .v{position:relative;background:#e3342b;overflow:hidden;display:grid;place-items:center}
+.hero .v svg{width:78%;filter:drop-shadow(0 30px 30px rgba(0,0,0,.3));animation:fl 5s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-14px) rotate(-2deg)}}
+.hero .v .st{position:absolute;top:24px;right:24px;width:110px;height:110px;border-radius:50%;background:#f1ede6;display:grid;place-items:center;text-align:center;font:400 22px/1 Anton;transform:rotate(12deg)}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.hero .t{border-right:0;border-bottom:1.5px solid #141210}.hero .v{min-height:420px}}
+section{padding:70px 4vw}
+.hd{display:flex;justify-content:space-between;align-items:end;margin-bottom:28px;gap:16px;flex-wrap:wrap}.hd h2{font:400 clamp(44px,6vw,76px)/.9 Anton;margin:0}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}.tabs span{border:1.5px solid #141210;padding:8px 16px;border-radius:99px;font-weight:600;font-size:13px}.tabs span:first-child{background:#141210;color:#f1ede6}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+.p .img{aspect-ratio:3/4;display:grid;place-items:center;position:relative;overflow:hidden}
+.p .img svg{width:72%;transition:transform .5s}.p:hover .img svg{transform:scale(1.08) rotate(3deg)}
+.p .tg{position:absolute;top:12px;left:12px;background:#141210;color:#f1ede6;font-size:11px;font-weight:700;padding:4px 9px}
+.p .add{position:absolute;left:12px;right:12px;bottom:12px;background:#f1ede6;text-align:center;padding:11px;font-weight:700;font-size:13px;transform:translateY(140%);transition:.3s}.p:hover .add{transform:none}
+.p h3{margin:12px 0 2px;font-size:16px;font-weight:600}.p .pr{font-weight:700}.p .pr s{color:#8a847b;font-weight:400;margin-left:6px}
+.sz{display:flex;gap:5px;margin-top:6px}.sz i{font-style:normal;font-size:11px;border:1px solid #bdb5a9;padding:1px 6px}
+.lb{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-block:1.5px solid #141210}
+.lb div{padding:50px 30px;min-height:300px;display:flex;flex-direction:column;justify-content:flex-end;border-right:1.5px solid #141210}.lb div:last-child{border:0}
+.lb h3{font:400 46px/.9 Anton;margin:0 0 10px}
+@media(max-width:800px){.lb{grid-template-columns:1fr}.lb div{border-right:0;border-bottom:1.5px solid #141210}}
+.perks{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.perks div{font-weight:700}.perks span{display:block;font-weight:400;color:#5d574f;font-size:14px}
+@media(max-width:800px){.perks{grid-template-columns:repeat(2,1fr)}}
+footer{background:#141210;color:#f1ede6;padding:60px 4vw 30px}footer h2{font:400 clamp(60px,14vw,190px)/.85 Anton;margin:0 0 30px}
+footer .r{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;color:#a39c92;font-size:13px}
+.demo{position:fixed;bottom:12px;left:12px;background:#e3342b;color:#fff;font-size:11px;font-weight:700;padding:5px 10px;z-index:9}
+</style></head><body>
+<div class="bar"><div>FREE SHIPPING ABOVE ₹999 ✦ CASH ON DELIVERY ✦ 7-DAY EASY RETURNS ✦ NEW DROP EVERY FRIDAY ✦ FREE SHIPPING ABOVE ₹999 ✦ CASH ON DELIVERY ✦ 7-DAY EASY RETURNS ✦ NEW DROP EVERY FRIDAY ✦&nbsp;</div></div>
+<nav><div class="l"><a>Men</a><a>Women</a><a>New drop</a><a>Sale</a></div><div class="brand">THREADLINE</div><div class="r"><a>Search</a><a>Wishlist</a><a>Cart (2)</a></div></nav>
+<header class="hero">
+<div class="t"><h1>New<span>Drop.</span></h1><div><p>Heavyweight cotton, oversized fits and colours that hit different. Drop 07 is live now.</p><div style="margin-top:22px"><a class="btn">SHOP THE DROP →</a></div></div></div>
+<div class="v"><div class="st">UPTO<br>40%<br>OFF</div>
+<svg viewBox="0 0 300 320" aria-hidden="true"><path d="M95 30 L60 40 L10 90 L40 135 L70 115 L70 300 L230 300 L230 115 L260 135 L290 90 L240 40 L205 30 Q150 75 95 30Z" fill="#f1ede6"/><path d="M95 30 Q150 75 205 30" fill="none" stroke="#141210" stroke-width="5"/><path d="M70 115 L70 300 L230 300 L230 115" fill="none" stroke="#0002" stroke-width="2"/><text x="150" y="190" text-anchor="middle" font-family="Anton" font-size="46" fill="#141210">THREAD</text><text x="150" y="232" text-anchor="middle" font-family="Anton" font-size="30" fill="#e3342b">LINE ✦ 07</text></svg></div>
+</header>
+<section><div class="hd"><h2>Trending now</h2><div class="tabs"><span>All</span><span>Tees</span><span>Hoodies</span><span>Cargos</span><span>Jackets</span></div></div><div class="grid" id="grid"></div></section>
+<div class="lb"><div style="background:#c9b8a3"><h3>Men</h3><a class="btn" style="align-self:start">SHOP MEN</a></div><div style="background:#2b3f57;color:#f1ede6"><h3>Women</h3><a class="btn" style="align-self:start;background:#f1ede6;color:#141210">SHOP WOMEN</a></div><div style="background:#e3342b;color:#fff"><h3>Sale</h3><a class="btn" style="align-self:start">SHOP SALE</a></div></div>
+<section class="perks"><div>Free shipping<span>On orders above ₹999</span></div><div>Cash on delivery<span>Pay when it arrives</span></div><div>7-day returns<span>No questions asked</span></div><div>Size exchange<span>Free, one time</span></div></section>
+<footer><h2>THREADLINE</h2><div class="r"><span>Instagram · YouTube · Size guide · Track order</span><span>© 2026 Threadline Apparel</span></div></footer>
+<div class="demo">Demo design · sample brand</div>
+<script>
+{const tee=c=>`<path d="M95 30 L60 40 L10 90 L40 135 L70 115 L70 300 L230 300 L230 115 L260 135 L290 90 L240 40 L205 30 Q150 75 95 30Z" fill="${c}"/><path d="M95 30 Q150 75 205 30" fill="none" stroke="#0003" stroke-width="5"/>`;
+const hood=c=>`<path d="M100 40 Q150 -10 200 40 L250 60 L290 200 L255 215 L235 130 L235 300 L65 300 L65 130 L45 215 L10 200 L50 60Z" fill="${c}"/><path d="M110 45 Q150 110 190 45" fill="#0002"/><rect x="105" y="200" width="90" height="50" rx="8" fill="#0001"/>`;
+const cargo=c=>`<path d="M80 20 L220 20 L240 300 L170 300 L150 110 L130 300 L60 300Z" fill="${c}"/><rect x="62" y="150" width="40" height="50" rx="4" fill="#0002"/><rect x="198" y="150" width="40" height="50" rx="4" fill="#0002"/><rect x="80" y="20" width="140" height="18" fill="#0002"/>`;
+const jk=c=>`<path d="M95 30 L40 50 L15 220 L55 228 L70 120 L70 300 L230 300 L230 120 L245 228 L285 220 L260 50 L205 30 L170 60 L150 300 L130 60Z" fill="${c}"/><path d="M130 60 L150 300 L170 60" fill="#0002"/><circle cx="160" cy="140" r="4" fill="#0004"/><circle cx="160" cy="190" r="4" fill="#0004"/>`;
+const P=[['Oversized Logo Tee',tee('#141210'),'#d8d0c4','₹899','₹1,299','NEW'],['Heavyweight Hoodie',hood('#7a8f6a'),'#e8e1d6','₹1,899','₹2,799','BESTSELLER'],['Utility Cargo Pants',cargo('#c2a97f'),'#d6cfc3','₹1,499','',''],['Varsity Jacket',jk('#2b3f57'),'#e3342b','₹2,999','₹4,499','40% OFF'],['Washed Graphic Tee',tee('#e3342b'),'#ece6dc','₹999','',''],['Zip Hoodie Ash',hood('#9b9a96'),'#2b3f57','₹2,199','',''],['Relaxed Cargo Black',cargo('#141210'),'#c9b8a3','₹1,599','₹1,999','SALE'],['Coach Jacket Olive',jk('#556b3a'),'#efe9df','₹2,499','','']];
+document.getElementById('grid').innerHTML=P.map(p=>`<a class="p"><div class="img" style="background:${p[2]}">${p[5]?`<span class="tg">${p[5]}</span>`:''}<svg viewBox="0 0 300 320">${p[1]}</svg><span class="add">ADD TO CART</span></div><h3>${p[0]}</h3><div class="pr">${p[3]}${p[4]?`<s>${p[4]}</s>`:''}</div><div class="sz"><i>S</i><i>M</i><i>L</i><i>XL</i></div></a>`).join('')}
+</script></body></html>

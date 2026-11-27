@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aurelia Fine Jewellery · Demo design</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}body{margin:0;background:#0c0a07;color:#efe4cc;font:15px/1.6 Jost,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+.top{background:#1a150d;color:#c9ad6e;font-size:12px;text-align:center;padding:8px;letter-spacing:.08em}
+nav{display:flex;align-items:center;justify-content:space-between;padding:20px 5vw;border-bottom:1px solid #2a2216;gap:20px}
+.brand{font:500 30px "Cormorant Garamond",serif;letter-spacing:.3em;color:#f3e6c6}
+nav .l{display:flex;gap:28px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#bda677}
+nav .r{display:flex;gap:16px;font-size:13px;color:#bda677}
+@media(max-width:800px){nav .l{display:none}.brand{font-size:24px}}
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:640px;background:radial-gradient(700px 500px at 75% 50%,#3b2d14,transparent 70%),#0c0a07;align-items:center;padding:40px 5vw;gap:30px}
+.hero small{letter-spacing:.3em;font-size:12px;color:#c9ad6e;text-transform:uppercase}
+.hero h1{font:400 clamp(48px,6.5vw,92px)/.98 "Cormorant Garamond",serif;margin:18px 0 22px}
+.hero h1 em{color:#d9b866}
+.hero p{color:#b9a884;max-width:440px;font-weight:300;font-size:17px}
+.btns{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap}
+.b1{background:linear-gradient(135deg,#f0d58c,#b8892e);color:#1a1208;padding:15px 30px;font-size:13px;letter-spacing:.15em;text-transform:uppercase;font-weight:500}
+.b2{border:1px solid #6b5630;padding:15px 30px;font-size:13px;letter-spacing:.15em;text-transform:uppercase;color:#d9c08a}
+.neck{width:100%;max-width:520px;justify-self:center}
+.sp{animation:tw 2.4s ease-in-out infinite;transform-origin:center}
+@keyframes tw{50%{opacity:.2;transform:scale(.6)}}
+@media(max-width:800px){.hero{grid-template-columns:1fr;text-align:center;min-height:0;padding-top:50px}.hero p{margin:auto}.btns{justify-content:center}}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid #2a2216;background:#110e09}
+.trust div{padding:24px;text-align:center;font-size:13px;letter-spacing:.1em;color:#bda677;text-transform:uppercase;border-right:1px solid #2a2216}
+.trust b{display:block;font:500 22px "Cormorant Garamond",serif;color:#efe4cc;letter-spacing:0;text-transform:none}
+@media(max-width:700px){.trust{grid-template-columns:repeat(2,1fr)}}
+section{padding:90px 5vw}
+.hd{text-align:center;margin-bottom:50px}.hd small{letter-spacing:.3em;font-size:12px;color:#c9ad6e;text-transform:uppercase}
+.hd h2{font:400 clamp(36px,4.5vw,56px)/1.05 "Cormorant Garamond",serif;margin:12px 0 0}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+.p .img{aspect-ratio:4/5;background:radial-gradient(circle at 50% 45%,#2e2415,#141009 70%);display:grid;place-items:center;border:1px solid #2a2216;position:relative;overflow:hidden;transition:.4s}
+.p:hover .img{border-color:#8a6d33}.p .img svg{width:70%;transition:transform .6s}.p:hover .img svg{transform:scale(1.08) rotate(-3deg)}
+.p .tag{position:absolute;top:12px;left:12px;font-size:10px;letter-spacing:.15em;background:#d9b866;color:#1a1208;padding:4px 8px;text-transform:uppercase}
+.p h3{font:500 21px "Cormorant Garamond",serif;margin:14px 0 2px}.p span{color:#b9a884;font-size:14px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:0;background:#141009}
+.split .a{background:linear-gradient(160deg,#3a2c12,#120e08);min-height:460px;display:grid;place-items:center}
+.split .b{padding:70px 6vw;display:flex;flex-direction:column;justify-content:center}
+.split h2{font:400 46px/1.05 "Cormorant Garamond",serif;margin:12px 0 18px}
+.split p{color:#b9a884;font-weight:300}
+@media(max-width:800px){.split{grid-template-columns:1fr}.split .a{min-height:300px}}
+.cats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.cats div{padding:40px 24px;text-align:center;border:1px solid #2a2216;background:#110e09;transition:.3s}.cats div:hover{background:#1a150d;border-color:#6b5630}
+.cats h3{font:500 26px "Cormorant Garamond",serif;margin:0 0 4px}.cats span{font-size:12px;letter-spacing:.15em;color:#bda677;text-transform:uppercase}
+@media(max-width:700px){.cats{grid-template-columns:1fr}}
+footer{padding:60px 5vw;border-top:1px solid #2a2216;display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px;color:#8f7d58;font-size:13px}
+.demo{position:fixed;bottom:12px;left:12px;background:#d9b866;color:#1a1208;font-size:11px;padding:5px 10px;border-radius:4px;z-index:9}
+</style></head><body>
+<div class="top">COMPLIMENTARY INSURED SHIPPING · LIFETIME EXCHANGE · BOOK A VIDEO CONSULTATION</div>
+<nav><div class="l"><a>High jewellery</a><a>Bridal</a><a>Diamonds</a></div><div class="brand">AURELIA</div><div class="r"><a>Gold rate</a><a>Search</a><a>Bag (0)</a></div></nav>
+<header class="hero">
+<div><small>The Bridal Edit 2026</small><h1>Timeless,<br>by <em>design</em></h1><p>Handcrafted bridal sets, solitaires and heirloom gold, made to be worn for a lifetime and passed on for generations.</p>
+<div class="btns"><a class="b1">Explore bridal</a><a class="b2">Book store visit</a></div></div>
+<svg class="neck" viewBox="0 0 500 460" aria-hidden="true"><defs>
+<linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#fff1c2"/><stop offset=".45" stop-color="#d9b866"/><stop offset="1" stop-color="#8a6420"/></linearGradient>
+<radialGradient id="d" cx=".35" cy=".3"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#d6ecff"/><stop offset="1" stop-color="#7fb0d8"/></radialGradient>
+<radialGradient id="e" cx=".35" cy=".3"><stop offset="0" stop-color="#9ff0c4"/><stop offset="1" stop-color="#0b6b45"/></radialGradient></defs>
+<path d="M60 40 Q250 360 440 40" fill="none" stroke="url(#g)" stroke-width="5"/>
+<path d="M75 52 Q250 380 425 52" fill="none" stroke="url(#g)" stroke-width="2" stroke-dasharray="2 6"/>
+<g id="beads"></g>
+<g transform="translate(250 290)"><path d="M0 0 L-46 34 L0 120 L46 34 Z" fill="url(#g)"/><path d="M0 14 L-30 38 L0 98 L30 38 Z" fill="url(#e)"/><circle cy="-8" r="16" fill="url(#d)" stroke="url(#g)" stroke-width="4"/></g>
+<g fill="#fff"><path class="sp" d="M250 270 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3z"/><path class="sp" style="animation-delay:-.8s" d="M300 340 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z"/><path class="sp" style="animation-delay:-1.6s" d="M190 200 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z"/></g>
+</svg>
+</header>
+<div class="trust"><div><b>BIS Hallmarked</b>Gold</div><div><b>Certified</b>Diamonds</div><div><b>Lifetime</b>Exchange</div><div><b>Since 1998</b>Craftsmanship</div></div>
+<section><div class="hd"><small>Bestsellers</small><h2>Pieces our clients adore</h2></div><div class="grid" id="grid"></div></section>
+<div class="split"><div class="a"><svg viewBox="0 0 200 200" width="240" aria-hidden="true"><defs><linearGradient id="g2" x1="0" x2="1"><stop offset="0" stop-color="#fff1c2"/><stop offset=".5" stop-color="#d9b866"/><stop offset="1" stop-color="#8a6420"/></linearGradient><radialGradient id="d2" cx=".35" cy=".3"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#cfe6ff"/><stop offset="1" stop-color="#6f9fc8"/></radialGradient></defs><ellipse cx="100" cy="125" rx="62" ry="62" fill="none" stroke="url(#g2)" stroke-width="12"/><path d="M100 36 L78 60 L100 82 L122 60Z" fill="url(#d2)" stroke="#fff" stroke-width="1"/><path class="sp" fill="#fff" d="M128 40 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z"/></svg></div>
+<div class="b"><small style="letter-spacing:.3em;font-size:12px;color:#c9ad6e">THE SOLITAIRE STUDIO</small><h2>Design your own engagement ring</h2><p>Choose the diamond, the metal and the setting with our design consultant, in store or on a video call.</p><div class="btns"><a class="b1">Start designing</a></div></div></div>
+<section><div class="hd"><small>Shop by category</small><h2>Find your piece</h2></div><div class="cats"><div><h3>Necklaces</h3><span>120+ designs</span></div><div><h3>Rings</h3><span>200+ designs</span></div><div><h3>Earrings</h3><span>150+ designs</span></div></div></section>
+<footer><span style="font:500 22px 'Cormorant Garamond';letter-spacing:.3em;color:#efe4cc">AURELIA</span><span>Stores · Care guide · Gold scheme · Contact</span><span>© 2026 Aurelia Fine Jewellery</span></footer>
+<div class="demo">Demo design · sample brand</div>
+<script>
+{const b=document.getElementById('beads');let s='';for(let i=1;i<20;i++){const t=i/20,x=(1-t)*(1-t)*60+2*(1-t)*t*250+t*t*440,y=(1-t)*(1-t)*40+2*(1-t)*t*360+t*t*40;s+=`<circle cx="${x}" cy="${y}" r="${i%2?7:4}" fill="${i%2?'url(#d)':'url(#g)'}"/>`}b.innerHTML=s;
+const G='<defs><linearGradient id="gg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#fff1c2"/><stop offset=".5" stop-color="#d9b866"/><stop offset="1" stop-color="#8a6420"/></linearGradient><radialGradient id="dd" cx=".35" cy=".3"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#cfe6ff"/><stop offset="1" stop-color="#6f9fc8"/></radialGradient><radialGradient id="rr" cx=".35" cy=".3"><stop offset="0" stop-color="#ffb3c0"/><stop offset="1" stop-color="#8c0f2b"/></radialGradient></defs>';
+const items=[['Celeste Solitaire Ring','₹1,24,500','New','<ellipse cx="100" cy="120" rx="50" ry="50" fill="none" stroke="url(#gg)" stroke-width="10"/><path d="M100 48 L82 66 L100 86 L118 66Z" fill="url(#dd)"/>'],
+['Rani Polki Choker','₹3,85,000','Bridal','<path d="M30 60 Q100 170 170 60" fill="none" stroke="url(#gg)" stroke-width="14"/><g fill="url(#rr)"><circle cx="60" cy="100" r="8"/><circle cx="100" cy="118" r="11"/><circle cx="140" cy="100" r="8"/></g><path d="M100 128 l-10 30 10 14 10-14z" fill="url(#gg)"/>'],
+['Aria Diamond Studs','₹68,900','','<circle cx="70" cy="100" r="22" fill="url(#dd)" stroke="url(#gg)" stroke-width="4"/><circle cx="130" cy="100" r="22" fill="url(#dd)" stroke="url(#gg)" stroke-width="4"/>'],
+['Heritage Gold Kada','₹2,12,000','22K','<ellipse cx="100" cy="100" rx="70" ry="38" fill="none" stroke="url(#gg)" stroke-width="18"/><ellipse cx="100" cy="100" rx="70" ry="38" fill="none" stroke="#fff3" stroke-width="2" stroke-dasharray="4 8"/>']];
+document.getElementById('grid').innerHTML=items.map(i=>`<a class="p"><div class="img">${i[2]?`<span class="tag">${i[2]}</span>`:''}<svg viewBox="0 0 200 200">${G}${i[3]}</svg></div><h3>${i[0]}</h3><span>${i[1]}</span></a>`).join('')}
+</script></body></html>

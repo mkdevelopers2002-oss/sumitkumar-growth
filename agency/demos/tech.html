@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NovaStack · Demo design</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}body{margin:0;background:#05060f;color:#eceefe;font:15px/1.6 "Space Grotesk",sans-serif;overflow-x:clip}a{color:inherit;text-decoration:none}
+.glow{position:absolute;inset:0 0 auto;height:900px;background:radial-gradient(600px 400px at 50% 0%,rgba(110,99,255,.45),transparent 70%),radial-gradient(400px 300px at 85% 30%,rgba(60,240,200,.25),transparent 70%);pointer-events:none}
+.gridbg{position:absolute;inset:0 0 auto;height:900px;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:56px 56px;-webkit-mask:radial-gradient(ellipse at 50% 20%,#000,transparent 70%);mask:radial-gradient(ellipse at 50% 20%,#000,transparent 70%);pointer-events:none}
+nav{position:relative;z-index:3;display:flex;align-items:center;justify-content:space-between;padding:20px 5vw;gap:20px}
+.brand{font-weight:700;font-size:20px;display:flex;gap:10px;align-items:center}.brand i{width:30px;height:30px;border-radius:8px;background:linear-gradient(135deg,#3cf0c8,#6e63ff);display:block}
+nav .l{display:flex;gap:28px;color:#a8acd0;font-size:14px}nav .r{display:flex;gap:12px;align-items:center;font-size:14px}
+.cta{background:#fff;color:#05060f;padding:10px 18px;border-radius:10px;font-weight:600}
+@media(max-width:800px){nav .l{display:none}}
+.hero{position:relative;z-index:2;text-align:center;padding:80px 5vw 0}
+.pill{display:inline-flex;gap:8px;align-items:center;border:1px solid #2a2d55;background:#0d0f24;padding:6px 14px;border-radius:99px;font-size:13px;color:#c4c7ee}.pill b{background:linear-gradient(90deg,#3cf0c8,#6e63ff);color:#05060f;padding:1px 8px;border-radius:99px;font-size:11px}
+.hero h1{font-size:clamp(44px,7vw,96px);line-height:.98;letter-spacing:-.04em;margin:24px auto 20px;max-width:960px;font-weight:700}
+.hero h1 span{background:linear-gradient(90deg,#3cf0c8,#8f9bff 50%,#e17bff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:#a8acd0;font-size:19px;max-width:620px;margin:0 auto 30px}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}.b1{background:linear-gradient(90deg,#3cf0c8,#6e63ff);color:#05060f;padding:15px 26px;border-radius:12px;font-weight:700}.b2{border:1px solid #2f3363;padding:15px 26px;border-radius:12px;font-weight:600;background:#0d0f24}
+.app{margin:70px auto 0;max-width:1080px;border-radius:18px;border:1px solid #262a52;background:linear-gradient(#0f1130,#080920);box-shadow:0 -10px 80px rgba(110,99,255,.35),0 40px 80px rgba(0,0,0,.6);text-align:left;overflow:hidden;transform:perspective(1400px) rotateX(10deg);transform-origin:top}
+.app .tb{display:flex;gap:6px;padding:12px 14px;border-bottom:1px solid #1e2147}.app .tb i{width:10px;height:10px;border-radius:50%;background:#2b2f5e}
+.app .in{display:grid;grid-template-columns:200px 1fr;min-height:380px}
+.app .sd{border-right:1px solid #1e2147;padding:16px;display:grid;gap:4px;align-content:start;font-size:13px;color:#8b90c0}.app .sd div{padding:8px 10px;border-radius:8px}.app .sd .on{background:#1a1d45;color:#fff}
+.app .mn{padding:20px;display:grid;gap:16px;align-content:start}
+.kp{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.kp div{background:#0b0d26;border:1px solid #1e2147;border-radius:12px;padding:14px}.kp span{font-size:12px;color:#8b90c0}.kp b{display:block;font-size:24px}.kp em{font-style:normal;font-size:12px;color:#3cf0c8}
+.ch{background:#0b0d26;border:1px solid #1e2147;border-radius:12px;padding:14px;height:200px}.ch svg{width:100%;height:100%}
+@media(max-width:800px){.app{transform:none}.app .in{grid-template-columns:1fr}.app .sd{display:none}.kp{grid-template-columns:1fr 1fr}}
+.logos{display:flex;justify-content:center;gap:50px;flex-wrap:wrap;padding:60px 5vw 20px;color:#5b608f;font-weight:700;font-size:20px;letter-spacing:.05em}
+section{padding:90px 5vw;position:relative}
+.hd{text-align:center;margin-bottom:46px}.hd h2{font-size:clamp(34px,4.5vw,56px);letter-spacing:-.03em;line-height:1.02;margin:10px 0}.hd p{color:#a8acd0}
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}@media(max-width:900px){.feat{grid-template-columns:1fr}}
+.feat div{padding:26px;border-radius:18px;border:1px solid #1e2147;background:linear-gradient(#0d0f26,#080918);transition:.3s}.feat div:hover{border-color:#4b4fa0;transform:translateY(-4px)}
+.feat i{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,#3cf0c833,#6e63ff33);font-style:normal;margin-bottom:16px;font-size:20px}
+.feat h3{margin:0 0 6px;font-size:19px}.feat p{margin:0;color:#a8acd0;font-size:14px}
+.price{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1000px;margin:auto}@media(max-width:900px){.price{grid-template-columns:1fr}}
+.price div{padding:30px;border-radius:20px;border:1px solid #1e2147;background:#0b0d22}.price .pop{background:linear-gradient(#0b0d22,#0b0d22) padding-box,linear-gradient(135deg,#3cf0c8,#6e63ff,#e17bff) border-box;border:1.5px solid transparent;box-shadow:0 20px 60px rgba(110,99,255,.25)}
+.price b{display:block;font-size:42px;letter-spacing:-.03em;margin:10px 0}.price small{color:#8b90c0}.price ul{padding-left:18px;color:#c4c7ee;margin:16px 0 22px;font-size:14px}
+footer{border-top:1px solid #1e2147;padding:40px 5vw;color:#6b70a0;font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.demo{position:fixed;bottom:12px;left:12px;background:linear-gradient(90deg,#3cf0c8,#6e63ff);color:#05060f;font-size:11px;font-weight:700;padding:5px 10px;border-radius:6px;z-index:9}
+</style></head><body>
+<div class="glow"></div><div class="gridbg"></div>
+<nav><div class="brand"><i></i>NovaStack</div><div class="l"><a>Product</a><a>Solutions</a><a>Pricing</a><a>Docs</a></div><div class="r"><a style="color:#a8acd0">Log in</a><a class="cta">Start free</a></div></nav>
+<header class="hero"><span class="pill"><b>NEW</b>AI workflows are here →</span>
+<h1>Automate your business <span>on autopilot</span></h1>
+<p>Connect your apps, automate repetitive work and see every metric in one dashboard. Set up in minutes, no code needed.</p>
+<div class="btns"><a class="b1">Start 14-day free trial</a><a class="b2">Book a demo</a></div>
+<div class="app"><div class="tb"><i></i><i></i><i></i></div><div class="in"><div class="sd"><div class="on">Overview</div><div>Workflows</div><div>Integrations</div><div>Analytics</div><div>Team</div></div>
+<div class="mn"><div class="kp"><div><span>Tasks automated</span><b>48,210</b><em>+18% this month</em></div><div><span>Hours saved</span><b>1,284</b><em>+22% this month</em></div><div><span>Active workflows</span><b>36</b><em>+4 new</em></div></div>
+<div class="ch"><svg viewBox="0 0 600 170" preserveAspectRatio="none"><defs><linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6e63ff" stop-opacity=".5"/><stop offset="1" stop-color="#6e63ff" stop-opacity="0"/></linearGradient><linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#3cf0c8"/><stop offset="1" stop-color="#8f9bff"/></linearGradient></defs><path d="M0 140 C60 130 90 100 150 105 S240 70 300 80 S400 40 460 45 S560 20 600 15 L600 170 L0 170Z" fill="url(#a)"/><path d="M0 140 C60 130 90 100 150 105 S240 70 300 80 S400 40 460 45 S560 20 600 15" fill="none" stroke="url(#l)" stroke-width="3"/></svg></div></div></div></div>
+</header>
+<div class="logos"><span>ACME</span><span>QUANTA</span><span>ORBITAL</span><span>LUMEN</span><span>VERTEX</span></div>
+<section><div class="hd"><h2>Everything you need to scale</h2><p>Powerful features, simple enough for every team.</p></div>
+<div class="feat"><div><i>⚡</i><h3>No-code workflows</h3><p>Drag, drop and automate any process across your tools.</p></div><div><i>◎</i><h3>Real-time analytics</h3><p>Live dashboards for sales, ops and support in one place.</p></div><div><i>⇄</i><h3>200+ integrations</h3><p>Connect CRM, email, payments, WhatsApp and more.</p></div><div><i>✦</i><h3>AI assistant</h3><p>Ask questions about your data in plain language.</p></div><div><i>🔒</i><h3>Enterprise security</h3><p>Encryption, roles and audit logs built in.</p></div><div><i>☁</i><h3>99.9% uptime</h3><p>Global cloud infrastructure that just works.</p></div></div></section>
+<section><div class="hd"><h2>Simple pricing</h2><p>Start free. Upgrade when you grow.</p></div>
+<div class="price"><div><small>Starter</small><b>₹0</b><small>Free forever</small><ul><li>3 workflows</li><li>1,000 tasks / month</li></ul><a class="b2" style="display:block;text-align:center">Get started</a></div>
+<div class="pop"><small>Growth · Most popular</small><b>₹2,499</b><small>per month</small><ul><li>Unlimited workflows</li><li>50,000 tasks / month</li><li>AI assistant</li></ul><a class="b1" style="display:block;text-align:center">Start free trial</a></div>
+<div><small>Enterprise</small><b>Custom</b><small>For large teams</small><ul><li>Dedicated support</li><li>SSO and audit logs</li></ul><a class="b2" style="display:block;text-align:center">Contact sales</a></div></div></section>
+<footer><span>© 2026 NovaStack</span><span>Product · Pricing · Docs · Privacy</span></footer>
+<div class="demo">Demo design · sample brand</div>
+</body></html>
