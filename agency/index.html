@@ -6,462 +6,480 @@
 <title>Sumit Kumar · Digital Growth</title>
 <meta name="description" content="Custom-coded websites with admin panel, real estate CRM, lead automation, SEO and ads. Sumit Kumar, Digital Growth & Lead Automation, Delhi NCR.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Bebas+Neue&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Bebas+Neue&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE: confident studio pitch to business owners, clear prices, no fluff
-   IDEA: a studio's showroom: floating 3D layers of the things we build (site, admin, CRM, chart)
-   PICTURE: CSS 3D stack in the hero, tilting 3D browser mockups for four industries
-   COLOUR and TYPE: deep green ground, lime-white, coral accent; Inter Tight + Inter; each demo theme has its own type
-   LAYOUT: hero, services, website package + stack, showcase, case study, CRM, pricing, process, FAQ, contact */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1613);--ink:light-dark(#0f1f1b,#e8efe9);--mut:light-dark(#4b5d57,#a3b4ad);--line:light-dark(#dce5e0,#22332e);--card:light-dark(#f3f7f4,#12201c);--g:#00463c;--g2:#0a5c4f;--lime:#e6f5c8;--coral:#ff6f59;--acc:light-dark(#00695a,#9fe0b6)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* VOICE: premium studio, dark and confident, like the best site builders' homepages
+   IDEA: a studio showroom at night: the product rises from the dark as you scroll
+   PICTURE: 3D CRM dashboard that flattens on scroll, aurora glow, auto-scrolling template gallery
+   COLOUR and TYPE: near-black ground, aurora of green, cyan, violet, pink; Inter Tight 800 giant titles + Inter
+   LAYOUT: hero, marquee, counters, gallery, bento services, website, case study, CRM, pricing toggle, process, FAQ, giant CTA */
+:root{color-scheme:dark;--bg:#07090c;--bg2:#0e1116;--card:#12161c;--line:#232a33;--ink:#f3f5f7;--mut:#9aa4b2;--c1:#00e09a;--c2:#22c3ff;--c3:#8b6bff;--c4:#ff4fa3;--c5:#ffb020;--grad:linear-gradient(90deg,var(--c1),var(--c2) 35%,var(--c3) 65%,var(--c4))}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.08;text-wrap:balance;margin:0}
-h2{font-size:clamp(30px,3.8vw,44px);margin-bottom:12px}
-h3{font-size:20px;margin-bottom:6px}
-p{margin:0 0 12px;max-width:66ch}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.02;text-wrap:balance;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(34px,5vw,64px);font-weight:800;margin-bottom:16px}
+h3{font-size:20px;font-weight:700;margin-bottom:6px;letter-spacing:-.01em}
+p{margin:0 0 12px;max-width:62ch}
 a{color:inherit}
-.band{padding:clamp(48px,6vw,88px) max(5vw,16px)}
+.band{padding:clamp(64px,9vw,130px) max(5vw,16px);position:relative}
 .wrap{max-width:1240px;margin:0 auto}
-.lede{color:var(--mut);font-size:17px;margin-bottom:32px}
-.alt{background:var(--card)}
-.dark{background:var(--g);color:#fff}.dark .lede,.dark p{color:#cfe6dc}
-nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--g) 94%,transparent);backdrop-filter:blur(8px);color:var(--lime)}
-nav .wrap{display:flex;gap:20px;align-items:center;padding:12px max(5vw,16px);flex-wrap:wrap}
-.logo{display:flex;align-items:center;gap:10px;margin-right:auto;color:#fff;text-decoration:none;font:700 18px "Inter Tight"}
-.logo i{width:34px;height:34px;border-radius:9px;background:var(--lime);color:var(--g);display:grid;place-items:center;font-style:normal;font-weight:800;transform:rotate(-6deg)}
-nav .links{display:flex;gap:18px;flex-wrap:wrap}
-nav .links a{text-decoration:none;font-size:14px;opacity:.85}nav .links a:hover{opacity:1}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:11px;font-weight:600;text-decoration:none;font-size:15px;border:0;cursor:pointer;transition:transform .2s}
+.center{text-align:center}.center p{margin-inline:auto}
+.lede{color:var(--mut);font-size:clamp(17px,1.6vw,20px);margin-bottom:40px}
+.gt{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:99px;border:1px solid var(--line);background:rgba(255,255,255,.04);font-size:13px;font-weight:500;color:#cfd6df}
+.pill i{width:7px;height:7px;border-radius:50%;background:var(--c1);box-shadow:0 0 10px var(--c1)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:99px;font-weight:600;text-decoration:none;font-size:15px;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s}
 .btn:hover{transform:translateY(-2px)}
-.btn.p{background:var(--lime);color:var(--g)}.btn.s{border:1.5px solid #6fa696;color:#fff;background:transparent}.btn.c{background:var(--coral);color:#fff}
-.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
-@media(max-width:820px){nav .links{width:100%;overflow-x:auto;flex-wrap:nowrap}nav .links a{flex:none}nav .btn{display:none}}
+.btn.w{background:#fff;color:#07090c}.btn.w:hover{box-shadow:0 10px 30px rgba(255,255,255,.2)}
+.btn.o{border:1px solid #3a434f;color:#fff;background:rgba(255,255,255,.03)}
+.btn.g{background:var(--grad);color:#07090c;box-shadow:0 10px 30px rgba(139,107,255,.35)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--c2);outline-offset:3px}
+/* nav */
+nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:50;width:min(1180px,calc(100% - 24px));display:flex;align-items:center;gap:18px;padding:8px 8px 8px 18px;border-radius:99px;background:rgba(14,17,22,.72);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.08)}
+.logo{display:flex;align-items:center;gap:10px;margin-right:auto;text-decoration:none;font:700 16px "Inter Tight";white-space:nowrap}
+.logo i{width:30px;height:30px;border-radius:9px;background:var(--grad);display:grid;place-items:center;font-style:normal;font-weight:800;color:#07090c}
+nav .links{display:flex;gap:22px}nav .links a{text-decoration:none;font-size:14px;color:var(--mut)}nav .links a:hover{color:#fff}
+nav .btn{min-height:40px;padding:0 18px;font-size:14px}
+@media(max-width:900px){nav .links{display:none}}
+@media(max-width:420px){.logo span{display:none}}
 /* hero */
-.hero{background:radial-gradient(1200px 600px at 80% 20%,#0b6a5a,transparent 60%),var(--g);color:#fff;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.hero h1{font-size:clamp(36px,5vw,56px);margin:14px 0 18px}
-.hero p{color:#cfe6dc;font-size:18px}
-.tag{display:inline-block;background:var(--lime);color:var(--g);font-weight:600;font-size:13px;padding:5px 12px;border-radius:99px}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
-.scene{height:440px;perspective:1100px;display:grid;place-items:center}
-.stack3d{position:relative;width:min(400px,90%);height:300px;transform-style:preserve-3d;transform:rotateX(18deg) rotateY(-24deg);transition:transform .25s ease-out}
-.layer{position:absolute;border-radius:14px;box-shadow:0 30px 60px rgba(0,0,0,.35);transform-style:preserve-3d}
-.l1{inset:0;background:#f7faf8;transform:translateZ(0)}
-.l1 .bar{height:26px;background:#dfe8e3;border-radius:14px 14px 0 0;display:flex;gap:6px;align-items:center;padding-left:10px}
-.l1 .bar b{width:9px;height:9px;border-radius:50%;background:#ff6f59}.l1 .bar b:nth-child(2){background:#f6c453}.l1 .bar b:nth-child(3){background:#3fb27f}
-.l1 .hb{margin:14px;height:96px;border-radius:10px;background:linear-gradient(120deg,#00463c,#2f8a76)}
-.l1 .rw{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 14px}.l1 .rw i{height:70px;border-radius:8px;background:#e6efe9}
-.l2{width:200px;height:140px;right:-46px;top:-40px;background:#10201c;color:#e6f5c8;transform:translateZ(90px);padding:14px;font:600 12px Inter}
-.l2 .ln{height:8px;border-radius:4px;background:#2b4a42;margin:9px 0}.l2 .ln.a{background:#e6f5c8;width:60%}.l2 .ln.b{width:80%}
-.l3{width:170px;height:120px;left:-50px;bottom:-34px;background:var(--lime);transform:translateZ(140px);padding:14px;color:#00463c;font:600 12px Inter}
-.l3 .bars{display:flex;align-items:flex-end;gap:7px;height:62px;margin-top:8px}.l3 .bars i{flex:1;background:#00463c;border-radius:3px 3px 0 0}
-.l4{width:120px;height:46px;right:20px;bottom:-24px;background:var(--coral);color:#fff;transform:translateZ(190px);display:grid;place-items:center;font:700 13px "Inter Tight"}
-.float{animation:float 6s ease-in-out infinite}
-@keyframes float{50%{translate:0 -12px}}
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #1f6a5d;margin-top:44px}
-.stats div{padding:18px 14px 0 0}.stats b{display:block;font:800 clamp(24px,3vw,34px) "Inter Tight";color:var(--lime)}.stats span{font-size:14px;color:#cfe6dc}
-@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.scene{height:360px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
-/* cards */
-.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
-.alt .card{background:var(--bg)}
-.card p{color:var(--mut);font-size:15px;margin:0}
-.ic{width:46px;height:46px;border-radius:12px;background:var(--g);display:grid;place-items:center;margin-bottom:14px}
-.ic svg{width:24px;height:24px;stroke:var(--lime);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.tilt{transition:transform .2s ease-out,box-shadow .2s;transform-style:preserve-3d;will-change:transform}
-.tilt:hover{box-shadow:0 24px 50px rgba(0,40,30,.18)}
-/* website package */
-.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
-@media(max-width:860px){.two{grid-template-columns:1fr}}
-.ticks{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:10px}
-.ticks li{padding-left:30px;position:relative}
-.ticks li::before{content:"";position:absolute;left:0;top:3px;width:20px;height:20px;border-radius:50%;background:var(--lime);border:1px solid #b9d98f}
-.ticks li::after{content:"";position:absolute;left:6px;top:8px;width:8px;height:5px;border-left:2.4px solid #00463c;border-bottom:2.4px solid #00463c;transform:rotate(-45deg)}
-.pricebox{background:var(--g);color:#fff;border-radius:20px;padding:28px;position:relative;overflow:hidden}
-.pricebox .amt{font:800 clamp(40px,5vw,56px) "Inter Tight";color:var(--lime);white-space:nowrap}
-.pricebox small{color:#cfe6dc}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
-.chip{display:flex;flex-direction:column;padding:10px 14px;border-radius:12px;background:var(--card);border:1px solid var(--line);font-weight:600;font-size:15px}
-.chip span{font-weight:400;font-size:13px;color:var(--mut)}
-.stackgrp{margin-top:22px}.stackgrp h3{font-size:16px;color:var(--mut);font-family:Inter;font-weight:600}
-/* showcase */
-.show{display:grid;gap:28px;grid-template-columns:repeat(2,minmax(0,1fr));perspective:1400px}
-@media(max-width:860px){.show{grid-template-columns:1fr}}
-.demo{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--bg);box-shadow:0 18px 40px rgba(0,30,20,.12)}
-.demo .chrome{display:flex;gap:6px;align-items:center;padding:10px 12px;background:#e9eeeb;color:#4b5d57;font-size:12px}
-.demo .chrome b{width:10px;height:10px;border-radius:50%;background:#ff6f59}.demo .chrome b:nth-child(2){background:#f6c453}.demo .chrome b:nth-child(3){background:#3fb27f}
-.demo .chrome span{margin-left:10px;background:#fff;border-radius:6px;padding:2px 10px;flex:1;max-width:240px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
-.demo .view{height:300px;position:relative;overflow:hidden}
-.demo .cap{padding:16px 18px;border-top:1px solid var(--line)}
-.demo .cap h3{font-size:18px}.demo .cap p{font-size:14px;color:var(--mut);margin:0}
-/* jewellery */
+.hero{padding-top:150px;text-align:center;overflow:hidden;isolation:isolate}
+.aurora{position:absolute;inset:-20% -10% auto;height:900px;z-index:-1;filter:blur(90px);opacity:.75}
+.aurora i{position:absolute;border-radius:50%;animation:drift 16s ease-in-out infinite alternate}
+.aurora i:nth-child(1){width:520px;height:420px;left:12%;top:10%;background:var(--c3)}
+.aurora i:nth-child(2){width:460px;height:380px;right:10%;top:4%;background:var(--c2);animation-delay:-5s}
+.aurora i:nth-child(3){width:420px;height:340px;left:38%;top:28%;background:var(--c4);opacity:.7;animation-delay:-9s}
+.aurora i:nth-child(4){width:380px;height:300px;left:-4%;top:40%;background:var(--c1);opacity:.6;animation-delay:-3s}
+@keyframes drift{to{transform:translate(80px,50px) scale(1.2)}}
+.grid-bg{position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:64px 64px;-webkit-mask:radial-gradient(ellipse at 50% 30%,#000 20%,transparent 70%);mask:radial-gradient(ellipse at 50% 30%,#000 20%,transparent 70%)}
+.hero h1{font-size:clamp(44px,8.2vw,108px);font-weight:800;margin:22px auto 22px;max-width:1100px;letter-spacing:-.04em;line-height:.98}
+.hero h1 .w{display:inline-block;opacity:0;transform:translateY(40px) rotateX(-40deg);filter:blur(8px);animation:wordin .9s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes wordin{to{opacity:1;transform:none;filter:none}}
+.hero .lede{max-width:680px;margin:0 auto 32px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.stage{perspective:1600px;margin-top:70px}
+.mock{max-width:1080px;margin:0 auto;border-radius:20px;background:linear-gradient(#151a21,#0d1015);border:1px solid #2a323d;box-shadow:0 60px 120px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.04),0 -20px 80px rgba(139,107,255,.25);transform:rotateX(28deg) scale(.92);transform-origin:50% 0;text-align:left;overflow:hidden;will-change:transform}
+.mock .top{display:flex;align-items:center;gap:7px;padding:12px 16px;border-bottom:1px solid #222a33}
+.mock .top b{width:11px;height:11px;border-radius:50%;background:#ff5f57}.mock .top b:nth-child(2){background:#febc2e}.mock .top b:nth-child(3){background:#28c840}
+.mock .top span{margin-left:12px;font-size:12px;color:var(--mut);background:#0a0d11;border-radius:8px;padding:4px 12px}
+.mock .body{display:grid;grid-template-columns:180px minmax(0,1fr);min-height:420px}
+.side{border-right:1px solid #222a33;padding:16px;display:grid;align-content:start;gap:6px;font-size:13px;color:var(--mut)}
+.side div{padding:8px 10px;border-radius:8px}.side .on{background:rgba(139,107,255,.18);color:#fff}
+.main{padding:18px;display:grid;gap:14px;align-content:start}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.kpi{background:#0a0d11;border:1px solid #222a33;border-radius:12px;padding:12px}
+.kpi span{font-size:12px;color:var(--mut)}.kpi b{display:block;font:700 22px "Inter Tight"}
+.kpi:nth-child(1) b{color:var(--c1)}.kpi:nth-child(2) b{color:var(--c2)}.kpi:nth-child(3) b{color:#b39dff}.kpi:nth-child(4) b{color:var(--c4)}
+.split{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:12px}
+.panel{background:#0a0d11;border:1px solid #222a33;border-radius:12px;padding:14px;font-size:13px}
+.panel h4{margin:0 0 10px;font:600 13px Inter;color:#cfd6df}
+.lead{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px;align-items:center;padding:8px 0;border-top:1px solid #1c232b}
+.lead em{font-style:normal;color:var(--mut);font-size:12px}
+.st{font-size:11px;font-weight:600;padding:3px 9px;border-radius:99px;white-space:nowrap}
+.s1{background:rgba(0,224,154,.15);color:var(--c1)}.s2{background:rgba(34,195,255,.15);color:var(--c2)}.s3{background:rgba(255,176,32,.15);color:var(--c5)}.s4{background:rgba(255,79,163,.15);color:var(--c4)}
+.chart{display:flex;align-items:flex-end;gap:8px;height:150px;padding-top:6px}
+.chart i{flex:1;border-radius:6px 6px 2px 2px;background:var(--grad);background-size:100% 300%;transform-origin:bottom;animation:barup 1.2s cubic-bezier(.2,.8,.2,1) both}
+@keyframes barup{from{transform:scaleY(0)}}
+.toast{position:absolute;right:6%;top:46%;background:#fff;color:#07090c;border-radius:14px;padding:12px 16px;font:600 13px Inter;box-shadow:0 20px 40px rgba(0,0,0,.4);display:flex;gap:10px;align-items:center;animation:bob 4s ease-in-out infinite;z-index:2}
+.toast i{width:28px;height:28px;border-radius:50%;background:var(--c1);display:grid;place-items:center;font-style:normal}
+@keyframes bob{50%{transform:translateY(-10px)}}
+@media(max-width:760px){.mock .body{grid-template-columns:1fr}.side{display:none}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.split{grid-template-columns:1fr}.toast{display:none}}
+/* marquee */
+.marq{border-block:1px solid var(--line);padding:22px 0;overflow:hidden;background:var(--bg2)}
+.marq .track{display:flex;gap:48px;width:max-content;animation:scrollx 40s linear infinite}
+.marq span{font:600 18px "Inter Tight";color:#7d8794;white-space:nowrap;display:flex;align-items:center;gap:48px}
+.marq span::after{content:"✦";color:#3a434f}
+@keyframes scrollx{to{transform:translateX(-50%)}}
+/* counters */
+.counts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.counts div{background:var(--bg);padding:30px 24px}
+.counts b{display:block;font:800 clamp(38px,5vw,60px)/1 "Inter Tight";letter-spacing:-.03em;margin-bottom:10px}
+.counts span{color:var(--mut);font-size:15px}
+@media(max-width:760px){.counts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* gallery */
+.gal{overflow:hidden;padding:10px 0 30px;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.gal .track{display:flex;gap:26px;width:max-content;animation:scrollx 55s linear infinite;perspective:1400px}
+.gal:hover .track{animation-play-state:paused}
+.demo{width:min(460px,82vw);flex:none;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--card);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.demo:hover{transform:translateY(-10px) rotateY(-6deg) rotateX(4deg);box-shadow:0 40px 80px rgba(0,0,0,.6),0 0 60px rgba(139,107,255,.2)}
+.demo .chrome{display:flex;gap:6px;align-items:center;padding:10px 12px;background:#1a1f27;font-size:11px;color:var(--mut)}
+.demo .chrome b{width:9px;height:9px;border-radius:50%;background:#ff5f57}.demo .chrome b:nth-child(2){background:#febc2e}.demo .chrome b:nth-child(3){background:#28c840}
+.demo .chrome span{margin-left:8px}
+.view{height:290px;position:relative;overflow:hidden}
+.demo .cap{padding:16px 18px;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.demo .cap h3{font-size:17px;margin:0}.demo .cap span{font-size:13px;color:var(--mut)}
 .jw{background:radial-gradient(500px 300px at 70% 40%,#3a2e17,#0d0b08);color:#f1e3c4;font-family:"Cormorant Garamond",serif;padding:22px 26px}
-.jw .tn{display:flex;justify-content:space-between;font:500 12px Inter;color:#c9b27c;letter-spacing:0}
+.tn{display:flex;justify-content:space-between;font:600 11px Inter;gap:10px}
+.jw .tn{color:#c9b27c}
 .jw h4{font-size:38px;font-weight:500;line-height:1;margin:34px 0 8px}.jw h4 em{color:#d8b45a}
-.jw p{font:400 13px Inter;color:#bba982;max-width:220px}
-.jw .bt{display:inline-block;margin-top:10px;border:1px solid #d8b45a;color:#d8b45a;font:600 12px Inter;padding:8px 14px}
-.ring{position:absolute;right:30px;top:70px;width:150px;height:150px;transform-style:preserve-3d;animation:spin 9s linear infinite}
+.jw p{font:400 13px Inter;color:#bba982;max-width:200px}
+.jw .bt{display:inline-block;margin-top:8px;border:1px solid #d8b45a;color:#d8b45a;font:600 12px Inter;padding:8px 14px}
+.ring{position:absolute;right:34px;top:76px;width:140px;height:140px;transform-style:preserve-3d;animation:spin 9s linear infinite}
 .ring i{position:absolute;inset:0;border-radius:50%;border:10px solid #d8b45a;box-shadow:inset 0 0 12px #6b5320,0 0 30px rgba(216,180,90,.35)}
 .ring b{position:absolute;left:50%;top:-18px;width:30px;height:30px;margin-left:-15px;background:linear-gradient(135deg,#fff,#bfe3ff 50%,#7ab8e8);transform:rotate(45deg);box-shadow:0 0 18px #cfe9ff}
 @keyframes spin{to{transform:rotateY(360deg)}}
-/* real estate */
-.re{background:linear-gradient(#cfe7f2,#f2f7f2 70%);color:#10201c;padding:18px 22px}
-.re .tn{display:flex;justify-content:space-between;font:600 12px Inter;color:#00463c}
-.re h4{font:800 28px/1.05 "Inter Tight";margin:22px 0 6px;max-width:230px}
-.re p{font-size:12px;color:#3c524b;max-width:220px;margin:0}
-.re .srch{position:absolute;left:22px;bottom:22px;background:#fff;border-radius:10px;padding:8px;display:flex;gap:8px;box-shadow:0 8px 20px rgba(0,0,0,.12);font:500 11px Inter;z-index:2}
+.re{background:linear-gradient(#bfe0f0,#eef6f1 70%);color:#10201c;padding:18px 22px}.re .tn{color:#00463c}
+.re h4{font:800 27px/1.05 "Inter Tight";margin:22px 0 6px;max-width:220px}.re p{font-size:12px;color:#3c524b;max-width:200px;margin:0}
+.re .srch{position:absolute;left:22px;bottom:20px;background:#fff;border-radius:10px;padding:7px;display:flex;gap:6px;box-shadow:0 8px 20px rgba(0,0,0,.12);font:500 11px Inter;z-index:2}
 .re .srch span{padding:6px 8px;background:#f0f5f2;border-radius:6px}.re .srch b{padding:6px 10px;background:#00463c;color:#fff;border-radius:6px}
-.re svg{position:absolute;right:0;bottom:0;width:62%;height:85%}
-/* clothing */
+.re svg{position:absolute;right:0;bottom:0;width:60%;height:85%}
 .cl{background:#f2ede6;color:#151313;padding:18px 22px}
-.cl .tn{display:flex;justify-content:space-between;font:600 12px Inter}
-.cl h4{font:400 86px/0.86 "Bebas Neue",sans-serif;margin:16px 0 0}.cl h4 span{color:#e0322b}
-.cl p{font:500 12px Inter;margin:8px 0 0;max-width:160px}
-.cl .tiles{position:absolute;right:18px;top:48px;display:grid;grid-template-columns:repeat(2,92px);gap:10px;transform:rotate(-4deg)}
-.cl .tiles i{height:110px;border-radius:4px;position:relative;overflow:hidden}
+.cl h4{font:400 84px/.86 "Bebas Neue",sans-serif;margin:16px 0 0}.cl h4 span{color:#e0322b}
+.cl p{font:500 12px Inter;margin:8px 0 0;max-width:150px}
+.cl .tiles{position:absolute;right:18px;top:46px;display:grid;grid-template-columns:repeat(2,86px);gap:10px;transform:rotate(-4deg)}
+.cl .tiles i{height:104px;border-radius:4px;position:relative;overflow:hidden}
 .cl .tiles i::after{content:"";position:absolute;left:22%;right:22%;top:18%;bottom:0;border-radius:40% 40% 0 0;background:rgba(255,255,255,.28)}
 .cl .tiles i:nth-child(1){background:#e0322b}.cl .tiles i:nth-child(2){background:#1d1d1d;transform:translateY(22px)}.cl .tiles i:nth-child(3){background:#c9b8a3}.cl .tiles i:nth-child(4){background:#3c5a7a;transform:translateY(22px)}
 .cl .sale{position:absolute;left:22px;bottom:18px;background:#151313;color:#f2ede6;font:600 12px Inter;padding:8px 14px}
-/* tech */
-.tc{background:radial-gradient(400px 260px at 75% 30%,#2b2a7a,#07081a 70%);color:#e9ecff;font-family:"Space Grotesk",sans-serif;padding:18px 22px}
-.tc .tn{display:flex;justify-content:space-between;font:500 12px "Space Grotesk";color:#a9b0ff}
-.tc h4{font:700 30px/1.05 "Space Grotesk";margin:26px 0 8px;max-width:230px}.tc h4 span{background:linear-gradient(90deg,#7cf2d6,#8f9bff);-webkit-background-clip:text;background-clip:text;color:transparent}
-.tc p{font-size:12px;color:#aab1d6;max-width:210px}
+.tc{background:radial-gradient(400px 260px at 75% 30%,#2b2a7a,#07081a 70%);color:#e9ecff;font-family:"Space Grotesk",sans-serif;padding:18px 22px}.tc .tn{color:#a9b0ff}
+.tc h4{font:700 29px/1.05 "Space Grotesk";margin:26px 0 8px;max-width:220px}.tc h4 span{background:linear-gradient(90deg,#7cf2d6,#8f9bff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tc p{font-size:12px;color:#aab1d6;max-width:200px}
 .tc .bt{display:inline-block;margin-top:6px;background:linear-gradient(90deg,#7cf2d6,#8f9bff);color:#07081a;font:700 12px "Space Grotesk";padding:8px 14px;border-radius:8px}
-.cube{position:absolute;right:56px;top:86px;width:110px;height:110px;transform-style:preserve-3d;animation:cube 10s linear infinite}
+.cube{position:absolute;right:56px;top:90px;width:100px;height:100px;transform-style:preserve-3d;animation:cube 10s linear infinite}
 .cube i{position:absolute;inset:0;border:1.5px solid #8f9bff;background:rgba(124,242,214,.08);box-shadow:inset 0 0 24px rgba(143,155,255,.35)}
-.cube i:nth-child(1){transform:translateZ(55px)}.cube i:nth-child(2){transform:rotateY(180deg) translateZ(55px)}.cube i:nth-child(3){transform:rotateY(90deg) translateZ(55px)}.cube i:nth-child(4){transform:rotateY(-90deg) translateZ(55px)}.cube i:nth-child(5){transform:rotateX(90deg) translateZ(55px)}.cube i:nth-child(6){transform:rotateX(-90deg) translateZ(55px)}
+.cube i:nth-child(1){transform:translateZ(50px)}.cube i:nth-child(2){transform:rotateY(180deg) translateZ(50px)}.cube i:nth-child(3){transform:rotateY(90deg) translateZ(50px)}.cube i:nth-child(4){transform:rotateY(-90deg) translateZ(50px)}.cube i:nth-child(5){transform:rotateX(90deg) translateZ(50px)}.cube i:nth-child(6){transform:rotateX(-90deg) translateZ(50px)}
 @keyframes cube{to{transform:rotateX(360deg) rotateY(360deg)}}
-@media(max-width:480px){.ring,.cube{right:14px;transform:scale(.75)}.cl .tiles{grid-template-columns:repeat(2,70px)}.cl .tiles i{height:86px}.cl h4{font-size:64px}.re svg{width:55%}.jw h4{font-size:30px}}
-/* case study */
-.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
-@media(max-width:860px){.case{grid-template-columns:1fr}}
-.flow{display:grid;gap:10px}
-.flow div{display:grid;grid-template-columns:40px 1fr;gap:14px;align-items:start;background:#0a5c4f;border:1px solid #1f6a5d;border-radius:14px;padding:14px}
-.flow b{width:40px;height:40px;border-radius:50%;background:var(--lime);color:var(--g);display:grid;place-items:center;font:800 16px "Inter Tight"}
-.flow h3{font-size:17px;color:#fff;margin-bottom:2px}.flow p{font-size:14px;margin:0}
+.in-{background:linear-gradient(160deg,#f6efe6,#e8d9c4);color:#2b2118;padding:18px 22px}.in- .tn{color:#7a5c3e}
+.in- h4{font:600 30px/1.05 "Cormorant Garamond",serif;margin:26px 0 8px;max-width:200px}.in- p{font-size:12px;color:#6b5847;max-width:190px}
+.lamp{position:absolute;right:50px;top:40px;width:150px;height:220px}
+.lamp .sh{position:absolute;left:25px;top:0;width:100px;height:70px;background:linear-gradient(#e7b56a,#c88a3a);clip-path:polygon(20% 0,80% 0,100% 100%,0 100%)}
+.lamp .gl{position:absolute;left:0;top:50px;width:150px;height:150px;background:radial-gradient(circle at 50% 0,rgba(255,210,130,.75),transparent 65%)}
+.lamp .pl{position:absolute;left:72px;top:70px;width:6px;height:120px;background:#5a4330}.lamp .bs{position:absolute;left:45px;top:188px;width:60px;height:12px;border-radius:6px;background:#5a4330}
+.note{font-size:13px;color:var(--mut);margin-top:6px}
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:minmax(200px,auto);gap:16px}
+.tile{border-radius:24px;padding:28px;background:var(--card);border:1px solid var(--line);position:relative;overflow:hidden;transition:transform .3s,border-color .3s;display:flex;flex-direction:column;justify-content:flex-end}
+.tile:hover{transform:translateY(-4px);border-color:#3a434f}
+.tile p{color:var(--mut);font-size:15px;margin:0}
+.tile::before{content:"";position:absolute;width:300px;height:300px;border-radius:50%;filter:blur(60px);opacity:.35;right:-80px;top:-100px;background:var(--k,var(--c3));transition:opacity .3s}
+.tile:hover::before{opacity:.6}
+.t1{grid-column:span 4;grid-row:span 2;--k:var(--c3)}.t2{grid-column:span 2;--k:var(--c1)}.t3{grid-column:span 2;--k:var(--c4)}.t4{grid-column:span 2;--k:var(--c2)}.t5{grid-column:span 2;--k:var(--c5)}.t6{grid-column:span 2;--k:#25d366}
+.t1 h3{font-size:clamp(26px,3vw,40px)}
+.ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;margin-bottom:auto;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1)}
+.ic svg{width:26px;height:26px;stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.t1 .mini{margin:10px 0 24px;display:grid;gap:10px;max-width:440px}
+.t1 .mini div{height:14px;border-radius:7px;background:rgba(255,255,255,.08);position:relative;overflow:hidden}
+.t1 .mini div::after{content:"";position:absolute;inset:0;width:var(--w);background:var(--grad);border-radius:7px;animation:fill 2.4s cubic-bezier(.2,.8,.2,1) both}
+@keyframes fill{from{width:0}}
+@media(max-width:900px){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}.t1{grid-column:span 2;grid-row:auto}.t2,.t3,.t4,.t5,.t6{grid-column:span 1}}
+@media(max-width:560px){.bento{grid-template-columns:1fr}.t1,.t2,.t3,.t4,.t5,.t6{grid-column:auto}}
+/* website + crm */
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+@media(max-width:900px){.two{grid-template-columns:1fr}}
+.ticks{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:12px}
+.ticks li{padding-left:32px;position:relative;color:#d6dce4}
+.ticks li::before{content:"";position:absolute;left:0;top:3px;width:21px;height:21px;border-radius:50%;background:var(--grad)}
+.ticks li::after{content:"";position:absolute;left:6px;top:8px;width:8px;height:5px;border-left:2.4px solid #07090c;border-bottom:2.4px solid #07090c;transform:rotate(-45deg)}
+.pbox{border-radius:28px;padding:34px;background:linear-gradient(var(--card),var(--card)) padding-box,var(--grad) border-box;border:1.5px solid transparent;position:relative;overflow:hidden;box-shadow:0 40px 100px rgba(139,107,255,.18)}
+.pbox::before{content:"";position:absolute;width:340px;height:340px;right:-120px;top:-140px;border-radius:50%;background:var(--c3);filter:blur(80px);opacity:.35}
+.pbox .amt{font:800 clamp(52px,7vw,80px)/1 "Inter Tight";letter-spacing:-.04em;margin:18px 0 6px}
+.pbox small{color:var(--mut);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{padding:10px 14px;border-radius:12px;background:var(--card);border:1px solid var(--line);font-weight:600;font-size:14px;transition:transform .2s,border-color .2s}
+.chip:hover{transform:translateY(-3px);border-color:var(--c2)}
+.chip span{display:block;font-weight:400;font-size:12px;color:var(--mut)}
+/* case */
+.case{border-radius:32px;background:radial-gradient(800px 400px at 100% 0%,rgba(139,107,255,.25),transparent 60%),radial-gradient(700px 400px at 0% 100%,rgba(0,224,154,.18),transparent 60%),var(--bg2);border:1px solid var(--line);padding:clamp(28px,5vw,64px)}
+.flow{display:grid;gap:12px}
+.flow div{display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:start;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:16px;padding:16px;transition:transform .25s,border-color .25s}
+.flow div:hover{transform:translateX(6px);border-color:#3a434f}
+.flow b{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font:800 17px "Inter Tight";color:#07090c}
+.flow div:nth-child(1) b{background:var(--c1)}.flow div:nth-child(2) b{background:var(--c2)}.flow div:nth-child(3) b{background:#b39dff}.flow div:nth-child(4) b{background:var(--c4)}.flow div:nth-child(5) b{background:var(--c5)}
+.flow h3{font-size:17px;margin-bottom:2px}.flow p{font-size:14px;color:var(--mut);margin:0}
+.crmg{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.crmg div{padding:18px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.crmg h3{font-size:16px}.crmg p{font-size:14px;color:var(--mut);margin:0}
+@media(max-width:520px){.crmg{grid-template-columns:1fr}}
 /* pricing */
-.plans{display:grid;gap:22px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.toggle{display:inline-flex;padding:5px;border-radius:99px;background:var(--card);border:1px solid var(--line);margin-bottom:40px;gap:4px}
+.toggle button{min-height:42px;padding:0 20px;border-radius:99px;border:0;background:transparent;color:var(--mut);font:600 14px Inter;cursor:pointer}
+.toggle button[aria-pressed=true]{background:#fff;color:#07090c}
+.toggle em{font-style:normal;font-size:12px;color:var(--c1);margin-left:6px}
+.toggle button[aria-pressed=true] em{color:#00a370}
+.plans{display:grid;gap:20px;grid-template-columns:repeat(2,minmax(0,1fr));text-align:left}
 @media(max-width:860px){.plans{grid-template-columns:1fr}}
-.plan{border-radius:20px;border:1px solid var(--line);overflow:hidden;background:var(--bg)}
-.plan .hd{background:var(--g);color:#fff;padding:22px 24px}.plan .hd p{color:#cfe6dc;margin:0;font-size:15px}
-.plan .rows{padding:6px 24px 20px}
-.prow{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
-.prow:last-child{border-bottom:0}
-.prow h3{font-size:17px;margin:0}.prow p{font-size:14px;color:var(--mut);margin:2px 0 0}
-.prow .pr{font:800 24px "Inter Tight";white-space:nowrap;text-align:right}.prow .pr small{display:block;font:500 12px Inter;color:var(--mut)}
-.save{display:inline-block;background:var(--coral);color:#fff;font-size:12px;font-weight:600;padding:2px 8px;border-radius:99px;margin-left:6px;vertical-align:2px}
-.best{background:color-mix(in srgb,var(--lime) 55%,transparent);border-radius:12px;padding-inline:12px;margin-inline:-12px;border-bottom:0}
-.plan .ft{padding:0 24px 24px}
-/* process + faq */
-.steps{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));counter-reset:s}
-.steps .card{counter-increment:s}
-.steps .card::before{content:counter(s);display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--g);color:var(--lime);font:800 16px "Inter Tight";margin-bottom:12px}
-details{border-bottom:1px solid var(--line);padding:4px 0}
-summary{cursor:pointer;font-weight:600;font-size:17px;padding:14px 0;min-height:44px;list-style:none;display:flex;justify-content:space-between;gap:12px}
-summary::after{content:"+";font-size:22px;color:var(--acc)}details[open] summary::after{content:"–"}
-details p{color:var(--mut)}
-footer{background:#002d26;color:#cfe6dc}
-.contact{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
-@media(max-width:860px){.contact{grid-template-columns:1fr}}
-.contact h2{color:#fff}
-.cbox{background:var(--g);border:1px solid #1f6a5d;border-radius:18px;padding:24px;display:grid;gap:14px}
-.cbox .r{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid #1f6a5d;padding-bottom:12px}
-.cbox .r:last-of-type{border:0}
-.cbox span{color:#9fc7b8;font-size:14px}.cbox b{color:#fff;font-size:17px;white-space:nowrap}
-.copy{font-size:13px;color:#7fa99b;margin-top:36px;border-top:1px solid #12443b;padding-top:18px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
-.wa{position:fixed;right:18px;bottom:18px;z-index:30;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.plan{border-radius:28px;padding:32px;background:var(--card);border:1px solid var(--line);position:relative;overflow:hidden;display:flex;flex-direction:column}
+.plan::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:var(--k)}
+.plan:nth-child(1){--k:linear-gradient(90deg,var(--c1),var(--c2))}.plan:nth-child(2){--k:linear-gradient(90deg,var(--c3),var(--c4))}
+.plan .lab{font-size:14px;font-weight:600;color:var(--mut)}
+.plan .big{display:flex;align-items:baseline;gap:8px;margin:14px 0 4px;flex-wrap:wrap}
+.plan .big b{font:800 clamp(44px,5vw,60px)/1 "Inter Tight";letter-spacing:-.03em;white-space:nowrap}
+.plan .big span{color:var(--mut);font-size:15px}
+.plan .sub{color:var(--mut);font-size:14px;margin-bottom:22px;min-height:22px}
+.plan .sub strong{color:var(--c1)}
+.rowp{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-top:1px solid var(--line);font-size:15px;flex-wrap:wrap}
+.rowp b{white-space:nowrap}
+.plan .btn{margin-top:auto;align-self:flex-start}
+.plan ul{margin:6px 0 26px}
+/* steps + faq */
+.steps{display:grid;gap:16px;grid-template-columns:repeat(4,minmax(0,1fr));counter-reset:s}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.steps{grid-template-columns:1fr}}
+.steps div{counter-increment:s;padding:26px;border-radius:22px;background:var(--card);border:1px solid var(--line)}
+.steps div::before{content:"0" counter(s);display:block;font:800 44px/1 "Inter Tight";margin-bottom:18px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.steps p{color:var(--mut);font-size:15px;margin:0}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font:600 18px "Inter Tight";padding:20px 0;min-height:44px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:26px;line-height:1;color:var(--c2);transition:transform .3s}details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--mut);padding-bottom:16px}
+/* final */
+.final{text-align:center;overflow:hidden;isolation:isolate}
+.final .aurora{top:10%;opacity:.5}
+.final h2{font-size:clamp(52px,11vw,150px);letter-spacing:-.05em;line-height:.92}
+.contact{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:900px;margin:44px auto 0;text-align:left}
+.contact div{padding:20px;border-radius:18px;background:rgba(255,255,255,.04);border:1px solid var(--line);backdrop-filter:blur(8px)}
+.contact span{display:block;font-size:13px;color:var(--mut)}.contact b{font-size:17px;overflow-wrap:anywhere}
+@media(max-width:760px){.contact{grid-template-columns:1fr}}
+footer{border-top:1px solid var(--line);padding:26px max(5vw,16px);color:var(--mut);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.wa{position:fixed;right:18px;bottom:18px;z-index:40;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(37,211,102,.4)}
 .wa svg{width:30px;height:30px;fill:#fff}
-.note{font-size:13px;color:var(--mut);margin-top:14px}
-/* ===== colourful 3D layer ===== */
-:root{--c1:#00d68f;--c2:#00b4ff;--c3:#7c5cff;--c4:#ff4fa3;--c5:#ffb020}
-.hero{background:linear-gradient(135deg,#00352d 0%,#00463c 35%,#1b2f7a 75%,#3a1d6e 100%);position:relative;isolation:isolate}
-.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;z-index:-1;animation:drift 14s ease-in-out infinite alternate}
-.b1{width:420px;height:420px;background:var(--c1);left:-120px;top:-80px}
-.b2{width:380px;height:380px;background:var(--c3);right:-80px;top:40px;animation-delay:-4s}
-.b3{width:300px;height:300px;background:var(--c4);right:30%;bottom:-140px;animation-delay:-8s;opacity:.4}
-.b4{width:260px;height:260px;background:var(--c2);left:35%;top:30%;opacity:.3;animation-delay:-2s}
-@keyframes drift{to{transform:translate(60px,40px) scale(1.15)}}
-.hero h1 .gr,.gtext{background:linear-gradient(90deg,#b8ffdf,#7fe3ff 40%,#d3b8ff 70%,#ffb3d9);-webkit-background-clip:text;background-clip:text;color:transparent}
-.stats{border-top-color:rgba(255,255,255,.18)}
-.stats b{background:linear-gradient(90deg,#b8ffdf,#7fe3ff,#ffc6e6);-webkit-background-clip:text;background-clip:text;color:transparent}
-.tag{background:linear-gradient(90deg,#e6f5c8,#c9f3ff)}
-.btn.p{background:linear-gradient(90deg,#e6f5c8,#b8f0ff);color:#00352d;box-shadow:0 8px 24px rgba(0,214,143,.35)}
-.btn.c{background:linear-gradient(90deg,var(--coral),var(--c4));box-shadow:0 8px 20px rgba(255,79,163,.3)}
-.l1 .hb{background:linear-gradient(120deg,var(--c1),var(--c2) 50%,var(--c3))}
-.l1 .rw i:nth-child(1){background:linear-gradient(135deg,#ffe3f0,#ffc2df)}.l1 .rw i:nth-child(2){background:linear-gradient(135deg,#e3f4ff,#bfe6ff)}.l1 .rw i:nth-child(3){background:linear-gradient(135deg,#fff2d6,#ffe0a3)}
-.l2{background:linear-gradient(160deg,#1b1f4a,#3a1d6e);border:1px solid rgba(255,255,255,.15)}
-.l2 .ln.a{background:linear-gradient(90deg,var(--c1),var(--c2))}
-.l3{background:linear-gradient(150deg,#e6f5c8,#b8f0ff)}
-.l3 .bars i{background:linear-gradient(var(--c3),var(--c2))}
-.l4{background:linear-gradient(90deg,var(--coral),var(--c4))}
-.orb{position:absolute;border-radius:50%;transform-style:preserve-3d}
-.o1{width:70px;height:70px;left:-70px;top:30px;background:radial-gradient(circle at 30% 30%,#fff,var(--c5) 35%,#c46a00 100%);transform:translateZ(120px);box-shadow:0 20px 40px rgba(0,0,0,.35)}
-.o2{width:46px;height:46px;right:-90px;bottom:60px;background:radial-gradient(circle at 30% 30%,#fff,var(--c4) 40%,#8a0a4c);transform:translateZ(60px)}
-.o3{width:34px;height:34px;left:42%;top:-70px;background:radial-gradient(circle at 30% 30%,#fff,var(--c2) 40%,#004f85);transform:translateZ(170px)}
-.torus{position:absolute;width:90px;height:90px;right:-60px;top:120px;border-radius:50%;border:12px solid transparent;background:conic-gradient(from 0deg,var(--c1),var(--c2),var(--c3),var(--c4),var(--c5),var(--c1)) border-box;-webkit-mask:linear-gradient(#000 0 0) padding-box exclude,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) padding-box exclude,linear-gradient(#000 0 0);transform:translateZ(200px) rotateX(60deg);animation:tor 8s linear infinite}
-@keyframes tor{to{transform:translateZ(200px) rotateX(60deg) rotateZ(360deg)}}
-/* section colour washes */
-#services{background:radial-gradient(600px 300px at 0% 0%,color-mix(in srgb,var(--c2) 14%,transparent),transparent),radial-gradient(600px 300px at 100% 100%,color-mix(in srgb,var(--c4) 12%,transparent),transparent),var(--bg)}
-.alt{background:radial-gradient(700px 360px at 100% 0%,color-mix(in srgb,var(--c3) 13%,transparent),transparent),radial-gradient(700px 360px at 0% 100%,color-mix(in srgb,var(--c1) 13%,transparent),transparent),var(--card)}
-#work{background:radial-gradient(800px 400px at 50% 0%,color-mix(in srgb,var(--c5) 12%,transparent),transparent),var(--bg)}
-#process{background:radial-gradient(700px 360px at 0% 50%,color-mix(in srgb,var(--c4) 10%,transparent),transparent),var(--bg)}
-/* glossy 3D cards */
-.card{position:relative;overflow:hidden;transform-style:preserve-3d}
-.card::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.35) 45%,transparent 60%);transform:translateX(-120%);transition:transform .7s;pointer-events:none}
-.card:hover::after{transform:translateX(120%)}
-.card .ic,.card h3{transform:translateZ(30px)}
-#svcG .card{border-top:4px solid var(--k)}
-#svcG .card:nth-child(1){--k:var(--c1)}#svcG .card:nth-child(2){--k:var(--c2)}#svcG .card:nth-child(3){--k:var(--c3)}#svcG .card:nth-child(4){--k:var(--c4)}#svcG .card:nth-child(5){--k:var(--c5)}#svcG .card:nth-child(6){--k:#25d366}
-#svcG .ic{background:linear-gradient(135deg,var(--k),color-mix(in srgb,var(--k) 55%,#000));box-shadow:0 10px 22px color-mix(in srgb,var(--k) 45%,transparent)}
-#svcG .ic svg{stroke:#fff}
-.chip{border:1px solid transparent;background:linear-gradient(var(--bg),var(--bg)) padding-box,linear-gradient(135deg,var(--c1),var(--c2),var(--c3),var(--c4)) border-box;transition:transform .2s}
-.chip:hover{transform:translateY(-3px) rotateX(10deg)}
-.pricebox{background:linear-gradient(145deg,#00463c,#0b3f6e 55%,#3a1d6e);box-shadow:0 30px 60px rgba(30,20,90,.35)}
-.pricebox::before{content:"";position:absolute;width:260px;height:260px;right:-90px;top:-90px;border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.5),var(--c4) 30%,transparent 70%);opacity:.5}
-.pricebox .amt{background:linear-gradient(90deg,#e6f5c8,#7fe3ff,#ffc6e6);-webkit-background-clip:text;background-clip:text;color:transparent}
-.dark{background:linear-gradient(135deg,#00352d,#00463c 40%,#16306e 100%)}
-.flow div{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.14);backdrop-filter:blur(6px)}
-.flow div:nth-child(1) b{background:var(--c1)}.flow div:nth-child(2) b{background:var(--c2)}.flow div:nth-child(3) b{background:#a996ff}.flow div:nth-child(4) b{background:var(--c4);color:#fff}.flow div:nth-child(5) b{background:var(--c5)}
-.plan:nth-child(1) .hd{background:linear-gradient(120deg,#00463c,#00a37a 60%,#00b4ff)}
-.plan:nth-child(2) .hd{background:linear-gradient(120deg,#3a1d6e,#7c5cff 55%,#ff4fa3)}
-.plan{box-shadow:0 20px 50px rgba(30,30,80,.12)}
-.best{background:linear-gradient(90deg,color-mix(in srgb,var(--c1) 22%,transparent),color-mix(in srgb,var(--c2) 18%,transparent))}
-.plan:nth-child(2) .best{background:linear-gradient(90deg,color-mix(in srgb,var(--c3) 22%,transparent),color-mix(in srgb,var(--c4) 18%,transparent))}
-.steps .card:nth-child(1)::before{background:var(--c1);color:#003}.steps .card:nth-child(2)::before{background:var(--c2);color:#003}.steps .card:nth-child(3)::before{background:var(--c3);color:#fff}.steps .card:nth-child(4)::before{background:var(--c4);color:#fff}
-footer{background:linear-gradient(135deg,#002d26,#14204f 70%,#2a1450)}
-.cbox{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.15);backdrop-filter:blur(8px)}
-.demo{box-shadow:0 30px 60px rgba(30,20,80,.22)}
-/* 3D scroll reveal */
-.rv{opacity:0;transform:perspective(1000px) rotateX(22deg) translateY(50px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
-.rv.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.float,.ring,.cube,.blob,.torus{animation:none}.tilt,.stack3d,.btn{transition:none}html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}}
+/* reveal */
+.rv{opacity:0;transform:translateY(60px) scale(.97);filter:blur(6px);transition:opacity 1s cubic-bezier(.2,.8,.2,1),transform 1s cubic-bezier(.2,.8,.2,1),filter 1s}
+.rv.in{opacity:1;transform:none;filter:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.hero h1 .w{opacity:1;transform:none;filter:none}.mock{transform:none!important}.rv{opacity:1;transform:none;filter:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
-<nav><div class="wrap">
-<a class="logo" href="#top"><i>S</i>Sumit Kumar · Digital Growth</a>
-<div class="links"><a href="#services">Services</a><a href="#website">Website</a><a href="#work">Our work</a><a href="#case">Case study</a><a href="#crm">CRM</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></div>
-<a class="btn p" href="https://wa.me/918126378545">WhatsApp us</a>
-</div></nav>
+<nav aria-label="Main">
+<a class="logo" href="#top"><i>S</i><span>Sumit Kumar</span></a>
+<div class="links"><a href="#work">Work</a><a href="#services">Services</a><a href="#case">Case study</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div>
+<a class="btn w" href="https://wa.me/918126378545?text=Hi%20Sumit%2C%20I%20want%20to%20grow%20my%20business">Get started</a>
+</nav>
 
 <header class="hero band" id="top">
-<i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i><i class="blob b4"></i>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div class="grid-bg" aria-hidden="true"></div>
 <div class="wrap">
-<div>
-<span class="tag">Websites · CRM · Leads · Automation</span>
-<h1>We build the website, bring the leads, and give you <span class="gr">the system to close them</span></h1>
-<p>Custom-coded websites with your own admin panel, a CRM made for Indian sales teams, and ads, SEO and automation that turn visitors into customers. One partner for your whole growth journey.</p>
-<div class="cta"><a class="btn p" href="https://wa.me/918126378545">Get a free consultation</a><a class="btn s" href="#pricing">See pricing</a></div>
+<span class="pill"><i></i>Websites · CRM · Leads · Automation</span>
+<h1 id="h1">Websites that sell. Leads that close.</h1>
+<p class="lede">Custom-coded websites with your own admin panel, a CRM built for Indian sales teams, and ads, SEO and automation that turn visitors into customers.</p>
+<div class="cta"><a class="btn g" href="https://wa.me/918126378545?text=Hi%20Sumit%2C%20I%20want%20a%20free%20consultation">Get a free consultation</a><a class="btn o" href="#work">See our designs</a></div>
+<div class="stage">
+<div class="mock" id="mock" aria-label="Preview of the Lead System CRM dashboard">
+<div class="top"><b></b><b></b><b></b><span>Lead System CRM · Dashboard</span></div>
+<div class="body">
+<div class="side"><div class="on">Dashboard</div><div>All leads</div><div>Follow-ups</div><div>Callers</div><div>Branches</div><div>Reports</div><div>Settings</div></div>
+<div class="main">
+<div class="kpis"><div class="kpi"><span>New leads today</span><b>128</b></div><div class="kpi"><span>Follow-ups due</span><b>42</b></div><div class="kpi"><span>Site visits booked</span><b>17</b></div><div class="kpi"><span>Active callers</span><b>12</b></div></div>
+<div class="split">
+<div class="panel"><h4>Latest leads</h4>
+<div class="lead"><span>Rahul S. <em>· 3 BHK · Meta form</em></span><span class="st s1">Interested</span><em>2m</em></div>
+<div class="lead"><span>Priya M. <em>· 2 BHK · Website</em></span><span class="st s2">Call back</span><em>9m</em></div>
+<div class="lead"><span>Amit K. <em>· Plot · Meta form</em></span><span class="st s3">Site visit</span><em>21m</em></div>
+<div class="lead"><span>Neha G. <em>· 4 BHK · Import</em></span><span class="st s4">Follow-up</span><em>34m</em></div>
 </div>
-<div class="scene" id="scene" aria-hidden="true">
-<div class="stack3d" id="stack">
-<div class="layer l1"><div class="bar"><b></b><b></b><b></b></div><div class="hb"></div><div class="rw"><i></i><i></i><i></i></div></div>
-<div class="layer l2 float">Admin panel<div class="ln a"></div><div class="ln b"></div><div class="ln"></div><div class="ln b"></div></div>
-<div class="layer l3 float" style="animation-delay:-2s">Leads this week<div class="bars"><i style="height:35%"></i><i style="height:55%"></i><i style="height:45%"></i><i style="height:75%"></i><i style="height:100%"></i></div></div>
-<div class="layer l4 float" style="animation-delay:-4s">New lead ✓</div>
-<i class="orb o1 float" style="animation-delay:-1s"></i><i class="orb o2 float" style="animation-delay:-3s"></i><i class="orb o3 float" style="animation-delay:-5s"></i><i class="torus"></i>
+<div class="panel"><h4>Leads by day</h4><div class="chart"><i style="height:40%"></i><i style="height:62%;animation-delay:.1s"></i><i style="height:50%;animation-delay:.2s"></i><i style="height:78%;animation-delay:.3s"></i><i style="height:66%;animation-delay:.4s"></i><i style="height:92%;animation-delay:.5s"></i><i style="height:100%;animation-delay:.6s"></i></div></div>
 </div>
 </div>
 </div>
-<div class="wrap"><div class="stats">
-<div><b>₹30,000</b><span>custom website with admin panel</span></div>
-<div><b>₹50,000</b><span>CRM setup, starting price</span></div>
-<div><b>4 branches</b><span>already run on our CRM</span></div>
-<div><b>Days</b><span>not months, to go live</span></div>
-</div></div>
+</div>
+</div>
+<p class="note" style="margin-top:18px">Dashboard preview with sample data.</p>
+</div>
+<div class="toast" aria-hidden="true"><i>✓</i>New lead assigned to Caller 3</div>
 </header>
 
-<section class="band" id="services"><div class="wrap">
-<h2>What we do for your business growth</h2>
-<p class="lede">Everything a growing business needs online, built and managed by one team that understands sales.</p>
-<div class="grid" id="svcG"></div>
+<div class="marq" aria-label="Technologies we use"><div class="track" id="marq"></div></div>
+
+<section class="band"><div class="wrap">
+<div class="counts rv" id="counts">
+<div><b class="gt" data-to="30000" data-pre="₹">₹0</b><span>Custom website with admin panel</span></div>
+<div><b class="gt" data-to="4">0</b><span>Branches running daily on our CRM</span></div>
+<div><b class="gt" data-to="24" data-suf="/7">0</b><span>Ad leads captured, no manual entry</span></div>
+<div><b class="gt" data-to="15" data-pre="7–" data-suf=" days">0</b><span>Typical time to launch a website</span></div>
+</div>
 </div></section>
 
-<section class="band alt" id="website"><div class="wrap two">
-<div>
-<h2>A custom-coded website, with your own admin panel</h2>
-<p class="lede">No slow drag-and-drop templates. Your site is hand-coded for speed, security and Google ranking, and you get an admin panel to change content yourself.</p>
-<ul class="ticks">
-<li>Unique design for your brand, built mobile-first</li>
-<li>Admin panel: update products, projects, prices, photos, blogs and offers yourself</li>
-<li>Lead forms and WhatsApp button, with every enquiry saved in your panel</li>
-<li>Fast loading, SSL security and SEO-ready structure for Google</li>
-<li>Google Maps, Analytics and Search Console set up</li>
-<li>Domain and hosting guidance, plus training on your admin panel</li>
-</ul>
-<div class="stackgrp"><h3>Technologies we build with</h3><div class="chips" id="techG"></div></div>
+<section class="band" id="work" style="padding-top:0"><div class="wrap center">
+<span class="pill"><i></i>Design range</span>
+<h2 class="rv" style="margin-top:18px">A look made for <span class="gt">your industry</span></h2>
+<p class="lede rv">Jewellery, real estate, fashion, tech or interiors: every business gets its own design, built to sell what it sells. Hover to pause.</p>
 </div>
-<div class="pricebox tilt">
-<span class="tag">Website package</span>
-<div class="amt" style="margin-top:14px">₹30,000</div>
-<small>One-time build, admin panel included</small>
-<ul class="ticks" style="margin-top:20px;color:#e6f5c8">
+<div class="gal"><div class="track" id="gal"></div></div>
+<p class="note center" style="text-align:center">Brand names shown are sample themes made to show our design range.</p>
+</section>
+
+<section class="band" id="services"><div class="wrap">
+<h2 class="rv">Everything your business<br>needs to <span class="gt">grow online</span></h2>
+<p class="lede rv">One team for your website, your leads and the system that closes them.</p>
+<div class="bento">
+<div class="tile t1 rv"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8"/></svg></div>
+<div class="mini"><div style="--w:92%"></div><div style="--w:74%"></div><div style="--w:86%"></div></div>
+<h3>Custom-coded websites with admin panel</h3><p>Fast, secure, SEO-ready sites and online stores. Change text, photos, products and prices yourself, no coding needed.</p></div>
+<div class="tile t2 rv"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5M17 11h4M19 9v4"/></svg></div><h3>CRM and lead management</h3><p>Every lead captured, assigned fairly and followed up on time.</p></div>
+<div class="tile t3 rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 11v2l13 5V6L3 11zM16 9a3 3 0 0 1 0 6"/></svg></div><h3>Meta and Google ads</h3><p>Lead campaigns built to bring buyers, not just clicks.</p></div>
+<div class="tile t4 rv"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/></svg></div><h3>SEO and local search</h3><p>Rank for your products and location on Google and Maps.</p></div>
+<div class="tile t5 rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div><h3>Lead automation</h3><p>Ad leads into your CRM or sheet, with instant alerts and reports.</p></div>
+<div class="tile t6 rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-13 8l-5 1 1-5a9 9 0 1 1 17-4z"/></svg></div><h3>WhatsApp marketing</h3><p>Buttons, auto-replies and broadcasts that keep customers close.</p></div>
+</div>
+</div></section>
+
+<section class="band" id="website"><div class="wrap two">
+<div>
+<h2 class="rv">Hand-coded.<br><span class="gt">Not a template.</span></h2>
+<p class="lede rv">Your site is written in real code for speed, security and Google ranking, and comes with an admin panel so you stay in control.</p>
+<ul class="ticks rv">
+<li>Unique design for your brand, built mobile-first</li>
+<li>Admin panel: update products, projects, prices, photos, blogs and offers</li>
+<li>Lead forms and WhatsApp button, every enquiry saved in your panel</li>
+<li>Fast loading, SSL security and SEO-ready structure</li>
+<li>Google Maps, Analytics and Search Console set up</li>
+</ul>
+<div class="chips rv" id="tech"></div>
+</div>
+<div class="pbox rv">
+<span class="pill"><i></i>Website package</span>
+<div class="amt gt">₹30,000</div>
+<small>One-time build · admin panel included</small>
+<ul class="ticks" style="margin-top:24px">
 <li>Up to 8 pages, custom design</li>
 <li>Admin panel with secure login</li>
 <li>Enquiry inbox and WhatsApp alerts</li>
-<li>Basic on-page SEO</li>
-<li>Free support for the first 30 days after launch</li>
+<li>On-page SEO setup</li>
+<li>Free support for 30 days after launch</li>
 </ul>
-<div class="cta" style="margin-top:6px"><a class="btn p" href="https://wa.me/918126378545?text=Hi%20Sumit%2C%20I%20want%20a%20website">Start my website</a></div>
-<p class="note" style="color:#9fc7b8">Domain, hosting and paid plugins are billed at actual cost.</p>
+<a class="btn w" href="https://wa.me/918126378545?text=Hi%20Sumit%2C%20I%20want%20a%20website">Start my website</a>
+<p class="note" style="margin-top:14px">Domain, hosting and paid plugins billed at actual cost.</p>
 </div>
 </div></section>
 
-<section class="band" id="work"><div class="wrap">
-<h2>Designs built for your industry</h2>
-<p class="lede">Every industry sells differently, so every site gets its own look and flow. Here are themes we design for four kinds of business. Move your mouse over them.</p>
-<div class="show">
-<div class="demo tilt"><div class="chrome"><b></b><b></b><b></b><span>jewellery-store-demo</span></div>
-<div class="view jw"><div class="tn"><span>AURELIA</span><span>Collections · Bridal · Gold rate</span></div>
-<h4>Crafted to be<br><em>treasured</em></h4><p>Bridal sets, daily wear and certified diamonds, with live gold rate and video call booking.</p><span class="bt">Book a store visit</span>
-<div class="ring"><i></i><b></b></div></div>
-<div class="cap"><h3>Jewellery store</h3><p>Luxury black and gold, product catalogue with weight and purity, live gold rate, bridal enquiry form.</p></div></div>
-
-<div class="demo tilt"><div class="chrome"><b></b><b></b><b></b><span>real-estate-demo</span></div>
-<div class="view re"><div class="tn"><span>SKYLINE HOMES</span><span>Projects · Floor plans · Site visit</span></div>
-<h4>2, 3 &amp; 4 BHK homes near the metro</h4><p>RERA details, floor plans, price list and site visit booking on one page.</p>
-<div class="srch"><span>Location</span><span>3 BHK</span><b>Search</b></div>
-<svg viewBox="0 0 300 240" aria-hidden="true"><defs><linearGradient id="bA" x1="0" x2="1"><stop offset="0" stop-color="#00463c"/><stop offset="1" stop-color="#0a6b5c"/></linearGradient><linearGradient id="bB" x1="0" x2="1"><stop offset="0" stop-color="#2f8a76"/><stop offset="1" stop-color="#4aa58f"/></linearGradient></defs>
-<rect x="40" y="40" width="90" height="200" fill="url(#bA)"/><polygon points="130,40 160,55 160,240 130,240" fill="#00362e"/>
-<rect x="170" y="90" width="80" height="150" fill="url(#bB)"/><polygon points="250,90 275,102 275,240 250,240" fill="#1f6a5d"/>
-<g fill="#e6f5c8" opacity=".85" id="win"></g>
-<rect x="0" y="232" width="300" height="8" fill="#9cc7a8"/></svg></div>
-<div class="cap"><h3>Real estate developer</h3><p>Project pages, floor plans, price list download and site visit booking, with every lead going straight into the CRM.</p></div></div>
-
-<div class="demo tilt"><div class="chrome"><b></b><b></b><b></b><span>clothing-brand-demo</span></div>
-<div class="view cl"><div class="tn"><span>THREADLINE</span><span>Men · Women · New drops · Cart (2)</span></div>
-<h4>New<br><span>Drop</span></h4><p>Streetwear essentials. Size guide, COD and easy returns.</p>
-<div class="tiles"><i></i><i></i><i></i><i></i></div><span class="sale">Shop the collection →</span></div>
-<div class="cap"><h3>Clothing brand</h3><p>Bold editorial look, product grid with sizes and colours, cart, offers and Instagram-ready lookbooks.</p></div></div>
-
-<div class="demo tilt"><div class="chrome"><b></b><b></b><b></b><span>tech-startup-demo</span></div>
-<div class="view tc"><div class="tn"><span>NOVASTACK</span><span>Product · Pricing · Docs · Login</span></div>
-<h4>Ship faster with <span>smart automation</span></h4><p>A product site with feature tours, pricing plans and a free-trial sign-up flow.</p><span class="bt">Start free trial</span>
-<div class="cube"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
-<div class="cap"><h3>Tech and SaaS company</h3><p>Dark futuristic theme, animated product visuals, pricing tables and trial sign-ups.</p></div></div>
-</div>
-<p class="note">Brand names above are sample themes made to show our design range. Your site is designed fresh for your brand.</p>
-</div></section>
-
-<section class="band dark" id="case"><div class="wrap case">
+<section class="band" id="case"><div class="wrap">
+<div class="case two" style="align-items:start">
 <div>
-<span class="tag">Case study · Real estate, Ghaziabad</span>
-<h2 style="margin-top:14px">A full lead system for a real estate developer with 4 branches</h2>
-<p>The problem: leads from Facebook and Instagram ads were sitting in Excel and WhatsApp. Callers copied numbers by hand, follow-ups were forgotten, some callers had too many leads while others sat idle, and the owner could not see which ad brought real site visits.</p>
-<p>What we built: a live CRM web app that the whole calling team uses every day across 4 branches. It has been running in the business since launch.</p>
-<div class="cta"><a class="btn p" href="https://wa.me/918126378545?text=Hi%20Sumit%2C%20please%20show%20me%20the%20CRM%20demo">Ask for a live demo</a></div>
+<span class="pill"><i></i>Case study · Real estate, Ghaziabad</span>
+<h2 class="rv" style="margin-top:18px;font-size:clamp(32px,4vw,52px)">A complete lead system for a developer with <span class="gt">4 branches</span></h2>
+<p class="rv" style="color:var(--mut)"><b style="color:#fff">The problem:</b> leads from Facebook and Instagram ads sat in Excel and WhatsApp. Callers copied numbers by hand, follow-ups were forgotten, some callers were overloaded while others sat idle, and the owner could not see which ad brought real site visits.</p>
+<p class="rv" style="color:var(--mut)"><b style="color:#fff">What we built:</b> a live CRM web app the whole calling team uses every day across 4 branches.</p>
+<a class="btn g rv" href="https://wa.me/918126378545?text=Hi%20Sumit%2C%20please%20show%20me%20the%20CRM%20demo" style="margin-top:10px">See it live</a>
 </div>
-<div class="flow" id="flowG"></div>
+<div class="flow" id="flow"></div>
+</div>
 </div></section>
 
 <section class="band" id="crm"><div class="wrap two">
 <div>
-<h2>Lead System CRM, made for Indian sales teams</h2>
-<p class="lede">The same system from the case study, set up for your business with your branches, callers and lead sources.</p>
-<div class="grid" id="crmG" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))"></div>
+<h2 class="rv">Lead System CRM,<br><span class="gt">made for India</span></h2>
+<p class="lede rv">The system from our case study, set up for your branches, callers and lead sources, with Hinglish guides for your team.</p>
+<div class="crmg rv" id="crmg"></div>
 </div>
-<div class="pricebox tilt">
-<span class="tag">CRM service</span>
-<div class="amt" style="margin-top:14px">₹50,000<span style="font-size:20px;color:#cfe6dc"> onwards</span></div>
+<div class="pbox rv">
+<span class="pill"><i></i>CRM service</span>
+<div class="amt gt">₹50,000<span style="font-size:22px;color:var(--mut);-webkit-text-fill-color:var(--mut)"> onwards</span></div>
 <small>One-time setup for your business</small>
-<ul class="ticks" style="margin-top:20px;color:#e6f5c8">
-<li>Your own secure CRM with a login for every caller</li>
-<li>Meta lead forms, website forms and Excel imports connected</li>
+<ul class="ticks" style="margin-top:24px">
+<li>Your own secure CRM, a login for every caller</li>
+<li>Meta lead forms, website forms and imports connected</li>
 <li>Branches, callers and daily lead caps set up</li>
-<li>Team training, with Hinglish guides</li>
+<li>Team training with Hinglish guides</li>
 </ul>
-<div class="cta" style="margin-top:6px"><a class="btn p" href="https://wa.me/918126378545?text=Hi%20Sumit%2C%20I%20want%20the%20CRM">Get the CRM</a></div>
-<p class="note" style="color:#9fc7b8">Final price depends on number of branches, callers and integrations.</p>
+<a class="btn w" href="https://wa.me/918126378545?text=Hi%20Sumit%2C%20I%20want%20the%20CRM">Get the CRM</a>
+<p class="note" style="margin-top:14px">Final price depends on branches, callers and integrations.</p>
 </div>
 </div></section>
 
-<section class="band alt" id="pricing"><div class="wrap">
-<h2>Simple, transparent pricing</h2>
-<p class="lede">Pay once to build. Then choose monthly management, or save with a yearly package.</p>
+<section class="band" id="pricing"><div class="wrap center">
+<h2 class="rv">Simple pricing.<br><span class="gt">Serious results.</span></h2>
+<p class="lede rv">Pay once to build. Then pick monthly management, or save with a yearly plan.</p>
+<div class="toggle" role="group" aria-label="Billing period"><button type="button" id="bm" aria-pressed="true">Monthly</button><button type="button" id="by" aria-pressed="false">Yearly<em>Save more</em></button></div>
 <div class="plans">
-<div class="plan tilt"><div class="hd"><h3>Website</h3><p>Custom-coded site with admin panel</p></div>
-<div class="rows">
-<div class="prow"><div><h3>Website build</h3><p>Design, coding, admin panel, launch</p></div><div class="pr">₹30,000<small>one-time</small></div></div>
-<div class="prow"><div><h3>Monthly care &amp; updates</h3><p>Content updates, new pages, offers, backups, speed and security checks</p></div><div class="pr">₹7,000<small>per month, onwards</small></div></div>
-<div class="prow best"><div><h3>Yearly care package <span class="save">Save ₹14,000</span></h3><p>12 months of care and updates, paid once</p></div><div class="pr">₹70,000<small>per year</small></div></div>
-</div><div class="ft"><a class="btn c" href="https://wa.me/918126378545?text=Hi%20Sumit%2C%20I%20want%20a%20website">Book website</a></div></div>
-
-<div class="plan tilt"><div class="hd"><h3>CRM</h3><p>Lead System CRM for your sales team</p></div>
-<div class="rows">
-<div class="prow"><div><h3>CRM setup</h3><p>Your own CRM, logins, lead sources, training</p></div><div class="pr">₹50,000<small>onwards, one-time</small></div></div>
-<div class="prow"><div><h3>Monthly management</h3><p>Lead flow checks, new callers and branches, reports, fixes and support</p></div><div class="pr">₹10,000<small>per month</small></div></div>
-<div class="prow best"><div><h3>Yearly management <span class="save">Save ₹20,000</span></h3><p>12 months of CRM management, paid once</p></div><div class="pr">₹1,00,000<small>per year</small></div></div>
-</div><div class="ft"><a class="btn c" href="https://wa.me/918126378545?text=Hi%20Sumit%2C%20I%20want%20the%20CRM">Book CRM</a></div></div>
+<div class="plan rv"><span class="lab">Website</span>
+<div class="big"><b id="wp">₹7,000</b><span id="wu">/ month onwards</span></div>
+<div class="sub" id="ws">Website care and updates</div>
+<div class="rowp"><span>Website build (one-time)</span><b>₹30,000</b></div>
+<div class="rowp"><span>Admin panel</span><b>Included</b></div>
+<ul class="ticks" style="margin-top:14px"><li>Content, price and offer updates</li><li>New pages and design changes</li><li>Backups, speed and security checks</li></ul>
+<a class="btn w" href="https://wa.me/918126378545?text=Hi%20Sumit%2C%20I%20want%20a%20website">Book website</a></div>
+<div class="plan rv"><span class="lab">CRM</span>
+<div class="big"><b id="cp">₹10,000</b><span id="cu">/ month</span></div>
+<div class="sub" id="cs">CRM management and support</div>
+<div class="rowp"><span>CRM setup (one-time)</span><b>₹50,000 onwards</b></div>
+<div class="rowp"><span>Caller logins</span><b>Included</b></div>
+<ul class="ticks" style="margin-top:14px"><li>Lead flow checks and fixes</li><li>New callers, branches and lead sources</li><li>Reports and ongoing support</li></ul>
+<a class="btn w" href="https://wa.me/918126378545?text=Hi%20Sumit%2C%20I%20want%20the%20CRM">Book CRM</a></div>
 </div>
-<p class="note">Monthly management is optional. Ad spend, domain, hosting and third-party API costs (such as WhatsApp API) are extra, at actual cost. Prices exclude GST if applicable.</p>
+<p class="note" style="margin-top:22px;max-width:none">Monthly management is optional. Ad spend, domain, hosting and third-party API costs are extra at actual cost. GST extra if applicable.</p>
 </div></section>
 
-<section class="band" id="process"><div class="wrap">
-<h2>How we work</h2>
-<p class="lede">Clear steps, regular updates, and nothing goes live until you approve it.</p>
+<section class="band" style="padding-top:0"><div class="wrap">
+<h2 class="rv">From first call<br>to <span class="gt">first lead</span></h2>
+<p class="lede rv">Clear steps, regular updates, and nothing goes live until you approve it.</p>
 <div class="steps">
-<div class="card tilt"><h3>Free consultation</h3><p>We understand your business, customers and goals on a call or meeting.</p></div>
-<div class="card tilt"><h3>Plan and design</h3><p>You see the page plan and design before any coding starts.</p></div>
-<div class="card tilt"><h3>Build and test</h3><p>We code the website or CRM, connect your lead sources and test everything.</p></div>
-<div class="card tilt"><h3>Launch and grow</h3><p>We go live, train your team, and keep improving with monthly care.</p></div>
+<div class="rv"><h3>Free consultation</h3><p>We understand your business, customers and goals.</p></div>
+<div class="rv"><h3>Plan and design</h3><p>You approve the page plan and design before coding.</p></div>
+<div class="rv"><h3>Build and test</h3><p>We code it, connect your lead sources and test everything.</p></div>
+<div class="rv"><h3>Launch and grow</h3><p>We go live, train your team and keep improving.</p></div>
 </div>
 </div></section>
 
-<section class="band alt" id="faq"><div class="wrap" style="max-width:860px">
-<h2>Common questions</h2>
-<div id="faqG" style="margin-top:20px"></div>
+<section class="band" id="faq" style="padding-top:0"><div class="wrap" style="max-width:860px">
+<h2 class="rv">Questions, answered</h2>
+<div id="faqG" style="margin-top:26px"></div>
 </div></section>
 
-<footer class="band" id="contact"><div class="wrap">
-<div class="contact">
-<div><h2>Let's grow your business</h2><p>Tell us what you sell and where you want to be in a year. We will suggest the right website, CRM and lead plan, free of cost.</p>
-<div class="cta"><a class="btn p" href="https://wa.me/918126378545?text=Hi%20Sumit%2C%20I%20want%20to%20grow%20my%20business">Chat on WhatsApp</a></div></div>
-<div class="cbox">
-<div class="r"><span>Name</span><b>Sumit Kumar</b></div>
-<div class="r"><span>Phone / WhatsApp</span><b><a href="tel:+918126378545" style="text-decoration:none">+91 81263 78545</a></b></div>
-<div class="r"><span>Email</span><b><a href="mailto:pastxo25@gmail.com" style="text-decoration:none">pastxo25@gmail.com</a></b></div>
-<div class="r"><span>Serving</span><b>Delhi NCR &amp; all India</b></div>
+<section class="band final" id="contact">
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div class="wrap">
+<h2 class="rv">Let's <span class="gt">grow.</span></h2>
+<p class="lede rv" style="margin:18px auto 30px">Tell us what you sell. We will suggest the right website, CRM and lead plan, free of cost.</p>
+<div class="cta rv"><a class="btn w" href="https://wa.me/918126378545?text=Hi%20Sumit%2C%20I%20want%20to%20grow%20my%20business">Chat on WhatsApp</a></div>
+<div class="contact rv">
+<div><span>Name</span><b>Sumit Kumar</b></div>
+<div><span>Phone / WhatsApp</span><b><a href="tel:+918126378545" style="text-decoration:none">+91 81263 78545</a></b></div>
+<div><span>Email</span><b><a href="mailto:pastxo25@gmail.com" style="text-decoration:none">pastxo25@gmail.com</a></b></div>
 </div>
-</div>
-<div class="copy"><span>© 2026 Sumit Kumar · Digital Growth &amp; Lead Automation</span><span>Websites · CRM · SEO · Ads · Automation</span></div>
-</div></footer>
+</div></section>
+
+<footer><div class="wrap"><span>© 2026 Sumit Kumar · Digital Growth &amp; Lead Automation</span><span>Delhi NCR &amp; all India</span></div></footer>
 
 <a class="wa" href="https://wa.me/918126378545" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg></a>
 
 <script>
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const ico={web:'<rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8"/>',crm:'<circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5M17 11h4M19 9v4"/>',ads:'<path d="M3 11v2l13 5V6L3 11zM16 9a3 3 0 0 1 0 6"/>',seo:'<circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/>',auto:'<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',wa:'<path d="M21 12a9 9 0 0 1-13 8l-5 1 1-5a9 9 0 1 1 17-4z"/>'};
-const svc=[["web","Custom websites","Hand-coded business sites, landing pages and online stores, each with its own admin panel."],["crm","CRM and lead management","Every lead captured, assigned fairly to callers and followed up on time, across all branches."],["ads","Meta and Google ads","Lead-generation campaigns with forms and audiences built to bring real buyers, not just clicks."],["seo","SEO and local search","Rank for your products, services and location on Google and Google Maps."],["auto","Lead automation","Ad leads into your CRM or sheet automatically, with instant alerts and daily reports."],["wa","WhatsApp marketing","WhatsApp buttons, auto-replies and broadcast campaigns to stay in touch with customers."]];
-document.getElementById('svcG').innerHTML=svc.map(s=>`<div class="card tilt"><div class="ic"><svg viewBox="0 0 24 24">${ico[s[0]]}</svg></div><h3>${esc(s[1])}</h3><p>${esc(s[2])}</p></div>`).join('');
-const tech=[["HTML5 & CSS3","Structure and design"],["JavaScript","Interactive pages"],["React.js / Next.js","Fast modern sites"],["Tailwind CSS","Responsive styling"],["Node.js & Express","Admin panel backend"],["Python","Automation and data"],["PHP / Laravel","Business websites"],["MongoDB / MySQL / PostgreSQL","Secure databases"],["Google Apps Script","Sheets automation"],["REST APIs","Meta, WhatsApp, payments"]];
-document.getElementById('techG').innerHTML=tech.map(t=>`<div class="chip">${esc(t[0])}<span>${esc(t[1])}</span></div>`).join('');
-const flow=[["Ad leads flow in automatically","New leads from Facebook and Instagram lead forms land in the CRM with no manual entry."],["Fair distribution","Leads are dealt one by one across callers and branches, with daily caps per caller."],["Follow-ups never missed","The CRM reads dates and times callers write in notes, sets reminders and sends push alerts."],["Auto re-distribution","Leads not answering for 4 days move to another caller automatically."],["Reports that improve ads","Every response syncs to Google Sheets, with reports per lead form to see which ads work."]];
-document.getElementById('flowG').innerHTML=flow.map((f,i)=>`<div><b>${i+1}</b><span><h3>${esc(f[0])}</h3><p>${esc(f[1])}</p></span></div>`).join('');
-const crm=[["Own login for every caller","Admin sees everything, callers see only their leads."],["Auto lead intake","Meta lead forms, website forms and imports."],["Fair assignment","Equal leads across callers and branches."],["Reminders and alerts","Push alerts for overdue follow-ups, plus an admin alert button."],["Full lead history","Every response kept, even after reassignment."],["Ad performance reports","See which lead form brings real interest."]];
-document.getElementById('crmG').innerHTML=crm.map(c=>`<div class="card tilt"><h3 style="font-size:17px">${esc(c[0])}</h3><p>${esc(c[1])}</p></div>`).join('');
-const faq=[["How long does a website take?","Most business websites go live in 7 to 15 days after we receive your content and photos. Bigger stores can take longer, and we tell you the timeline before starting."],["Can I update the website myself?","Yes. Every ₹30,000 website comes with an admin panel where you can change text, photos, products, prices and offers without any coding."],["What is included in monthly care?","Content and price updates, new offers and pages, backups, speed and security checks, and small design changes. Plans start at ₹7,000 a month, or ₹70,000 for a full year."],["Is the CRM only for real estate?","It was built for real estate sales teams, but it works for any business that gets leads from ads and follows up by phone, such as interiors, education, clinics and showrooms."],["Do I have to take monthly management?","No. It is optional. Many clients take it so their website or CRM stays updated and someone is always there to help."],["Which code will my website be built in?","We choose based on your needs: usually React or Next.js with Node.js for modern sites, or PHP and Laravel for classic business sites, with a secure database for your admin panel."]];
-document.getElementById('faqG').innerHTML=faq.map(f=>`<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join('');
-const win=document.getElementById('win');let w='';for(let r=0;r<9;r++)for(let c=0;c<3;c++)w+=`<rect x="${52+c*26}" y="${56+r*20}" width="14" height="10" rx="1"/>`;for(let r=0;r<6;r++)for(let c=0;c<3;c++)w+=`<rect x="${180+c*22}" y="${104+r*20}" width="12" height="10" rx="1" opacity="${(r+c)%3?1:.4}"/>`;win.innerHTML=w;
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const rvEls=document.querySelectorAll('.band:not(.hero) h2, .band:not(.hero) .lede, .card, .demo, .plan, .pricebox, .flow div, .chip, details');
+// headline words
+const h=document.getElementById('h1');const words=h.textContent.trim().split(' ');
+h.innerHTML=words.map((w,i)=>`<span class="w${i>=3?' gt':''}" style="animation-delay:${.08+i*.09}s">${esc(w)}</span>`).join(' ');
+// marquee
+const tech=['HTML5','CSS3','JavaScript','React.js','Next.js','Tailwind CSS','Node.js','Express','Python','PHP','Laravel','MongoDB','MySQL','PostgreSQL','Google Apps Script','Meta Lead Ads','WhatsApp API','Google Ads'];
+const mq=tech.map(t=>`<span>${esc(t)}</span>`).join('');document.getElementById('marq').innerHTML=mq+mq;
+document.getElementById('tech').innerHTML=[["HTML5 & CSS3","Structure and design"],["JavaScript","Interactive pages"],["React.js / Next.js","Fast modern sites"],["Tailwind CSS","Responsive styling"],["Node.js & Express","Admin panel backend"],["Python","Automation and data"],["PHP / Laravel","Business websites"],["MongoDB / MySQL / PostgreSQL","Secure databases"]].map(t=>`<div class="chip">${esc(t[0])}<span>${esc(t[1])}</span></div>`).join('');
+// gallery
+let win='';for(let r=0;r<9;r++)for(let c=0;c<3;c++)win+=`<rect x="${52+c*26}" y="${56+r*20}" width="14" height="10" rx="1"/>`;for(let r=0;r<6;r++)for(let c=0;c<3;c++)win+=`<rect x="${180+c*22}" y="${104+r*20}" width="12" height="10" rx="1" opacity="${(r+c)%3?1:.4}"/>`;
+const demos=[
+['jewellery-store','jw','<div class="tn"><span>AURELIA</span><span>Collections · Bridal · Gold rate</span></div><h4>Crafted to be<br><em>treasured</em></h4><p>Bridal sets, daily wear and certified diamonds, with live gold rate.</p><span class="bt">Book a store visit</span><div class="ring"><i></i><b></b></div>','Jewellery store','Luxury black and gold'],
+['real-estate','re',`<div class="tn"><span>SKYLINE HOMES</span><span>Projects · Floor plans · Visit</span></div><h4>2, 3 &amp; 4 BHK homes near the metro</h4><p>Floor plans, price list and site visit booking.</p><div class="srch"><span>Location</span><span>3 BHK</span><b>Search</b></div><svg viewBox="0 0 300 240" aria-hidden="true"><rect x="40" y="40" width="90" height="200" fill="#00463c"/><polygon points="130,40 160,55 160,240 130,240" fill="#00362e"/><rect x="170" y="90" width="80" height="150" fill="#2f8a76"/><polygon points="250,90 275,102 275,240 250,240" fill="#1f6a5d"/><g fill="#e6f5c8" opacity=".85">${win}</g><rect x="0" y="232" width="300" height="8" fill="#9cc7a8"/></svg>`,'Real estate developer','Projects and site visits'],
+['clothing-brand','cl','<div class="tn"><span>THREADLINE</span><span>Men · Women · Cart (2)</span></div><h4>New<br><span>Drop</span></h4><p>Streetwear essentials. COD and easy returns.</p><div class="tiles"><i></i><i></i><i></i><i></i></div><span class="sale">Shop the collection →</span>','Clothing brand','Bold editorial store'],
+['tech-startup','tc','<div class="tn"><span>NOVASTACK</span><span>Product · Pricing · Login</span></div><h4>Ship faster with <span>smart automation</span></h4><p>Feature tours, pricing plans and free-trial sign-ups.</p><span class="bt">Start free trial</span><div class="cube"><i></i><i></i><i></i><i></i><i></i><i></i></div>','Tech and SaaS','Dark futuristic theme'],
+['interior-showroom','in-','<div class="tn"><span>CASA LUME</span><span>Lighting · Furniture · Decor</span></div><h4>Light up every corner of home</h4><p>Lamps, sofas and decor with showroom visit booking.</p><div class="lamp"><i class="gl"></i><i class="sh"></i><i class="pl"></i><i class="bs"></i></div>','Interior and decor','Warm, elegant showroom']];
+const card=d=>`<div class="demo"><div class="chrome"><b></b><b></b><b></b><span>${d[0]}</span></div><div class="view ${d[1]}">${d[2]}</div><div class="cap"><h3>${d[3]}</h3><span>${d[4]}</span></div></div>`;
+const g=demos.map(card).join('');document.getElementById('gal').innerHTML=g+g;
+// case + crm
+document.getElementById('flow').innerHTML=[["Ad leads flow in automatically","Facebook and Instagram lead-form leads land in the CRM with no manual entry."],["Fair distribution","Leads dealt one by one across callers and branches, with daily caps."],["Follow-ups never missed","The CRM reads dates and times in caller notes, sets reminders and pushes alerts."],["Auto re-distribution","Leads not answering for 4 days move to another caller automatically."],["Reports that improve ads","Every response syncs to Google Sheets, with reports per lead form."]].map((f,i)=>`<div class="rv"><b>${i+1}</b><span><h3>${esc(f[0])}</h3><p>${esc(f[1])}</p></span></div>`).join('');
+document.getElementById('crmg').innerHTML=[["Login for every caller","Admin sees all, callers see their own leads."],["Auto lead intake","Meta forms, website forms and imports."],["Reminders and alerts","Push alerts for overdue follow-ups."],["Full lead history","Every response kept, even after reassignment."]].map(c=>`<div><h3>${esc(c[0])}</h3><p>${esc(c[1])}</p></div>`).join('');
+document.getElementById('faqG').innerHTML=[["How long does a website take?","Most business websites go live in 7 to 15 days after we receive your content and photos. Bigger stores can take longer, and we share the timeline before starting."],["Can I update the website myself?","Yes. Every ₹30,000 website comes with an admin panel to change text, photos, products, prices and offers without coding."],["What is included in monthly care?","Content and price updates, new offers and pages, backups, speed and security checks, and small design changes. From ₹7,000 a month, or ₹70,000 for a full year."],["Is the CRM only for real estate?","It was built for real estate sales teams, but it suits any business that gets leads from ads and follows up by phone, such as interiors, education, clinics and showrooms."],["Do I have to take monthly management?","No, it is optional. Many clients take it so their website or CRM stays updated and help is always a message away."],["Which code will my website be built in?","Usually React or Next.js with Node.js for modern sites, or PHP and Laravel for classic business sites, with a secure database behind your admin panel."]].map(f=>`<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join('');
+// pricing toggle
+const P={m:{wp:'₹7,000',wu:'/ month onwards',ws:'Website care and updates',cp:'₹10,000',cu:'/ month',cs:'CRM management and support'},y:{wp:'₹70,000',wu:'/ year',ws:'<strong>Save ₹14,000</strong> vs paying monthly',cp:'₹1,00,000',cu:'/ year',cs:'<strong>Save ₹20,000</strong> vs paying monthly'}};
+const bm=document.getElementById('bm'),by=document.getElementById('by');
+const setP=k=>{const v=P[k];for(const id of['wp','wu','cp','cu'])document.getElementById(id).textContent=v[id];document.getElementById('ws').innerHTML=v.ws;document.getElementById('cs').innerHTML=v.cs;bm.setAttribute('aria-pressed',k==='m');by.setAttribute('aria-pressed',k==='y')};
+bm.addEventListener('click',()=>setP('m'));by.addEventListener('click',()=>setP('y'));
+// counters
+const fmt=n=>n.toLocaleString('en-IN');
+const runCount=el=>{const to=+el.dataset.to,pre=el.dataset.pre||'',suf=el.dataset.suf||'';if(reduce){el.textContent=pre+fmt(to)+suf;return}const t0=performance.now(),dur=1600;const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,3);el.textContent=pre+fmt(Math.round(to*e))+suf;if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const cEls=document.querySelectorAll('#counts b');
+// reveal
+const rv=document.querySelectorAll('.rv');
 if(!reduce&&'IntersectionObserver' in window){
-rvEls.forEach((el,i)=>{el.classList.add('rv');el.style.transitionDelay=((i%4)*80)+'ms'});
-const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){const t=e.target;t.classList.add('in');io.unobserve(t);setTimeout(()=>{t.classList.remove('rv','in');t.style.transitionDelay=''},1300)}},{threshold:.12});
-rvEls.forEach(el=>io.observe(el));
-setTimeout(()=>rvEls.forEach(el=>el.classList.add('in')),6000);}
-if(!reduce&&matchMedia('(hover: hover)').matches){
-for(const el of document.querySelectorAll('.tilt')){
-el.addEventListener('mousemove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform=`perspective(900px) rotateY(${x*8}deg) rotateX(${-y*8}deg) translateY(-4px)`});
-el.addEventListener('mouseleave',()=>{el.style.transform=''});}
-const sc=document.getElementById('scene'),st=document.getElementById('stack');
-document.querySelector('.hero').addEventListener('mousemove',e=>{const r=sc.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;st.style.transform=`rotateX(${18-y*14}deg) rotateY(${-24+x*22}deg)`});
-}
+const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){const t=e.target;t.classList.add('in');io.unobserve(t);if(t.id==='counts')cEls.forEach(runCount)}},{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+rv.forEach((el,i)=>{el.style.transitionDelay=((i%3)*90)+'ms';io.observe(el)});
+setTimeout(()=>{rv.forEach(el=>{if(!el.classList.contains('in')){el.classList.add('in');if(el.id==='counts')cEls.forEach(runCount)}})},9000);
+}else{rv.forEach(el=>el.classList.add('in'));cEls.forEach(runCount)}
+// hero mock flattens on scroll
+const mock=document.getElementById('mock');
+if(!reduce){let tk=false;const upd=()=>{const r=mock.getBoundingClientRect(),vh=innerHeight;const p=Math.min(1,Math.max(0,(vh-r.top)/(vh*.9)));mock.style.transform=`rotateX(${28*(1-p)}deg) scale(${.92+.08*p})`;tk=false};addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(upd)}},{passive:true});upd();}
 }
 </script>
 </body>
