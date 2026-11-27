@@ -176,7 +176,69 @@ footer{background:#002d26;color:#cfe6dc}
 .wa{position:fixed;right:18px;bottom:18px;z-index:30;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.25)}
 .wa svg{width:30px;height:30px;fill:#fff}
 .note{font-size:13px;color:var(--mut);margin-top:14px}
-@media(prefers-reduced-motion:reduce){.float,.ring,.cube{animation:none}.tilt,.stack3d,.btn{transition:none}html{scroll-behavior:auto}}
+/* ===== colourful 3D layer ===== */
+:root{--c1:#00d68f;--c2:#00b4ff;--c3:#7c5cff;--c4:#ff4fa3;--c5:#ffb020}
+.hero{background:linear-gradient(135deg,#00352d 0%,#00463c 35%,#1b2f7a 75%,#3a1d6e 100%);position:relative;isolation:isolate}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;z-index:-1;animation:drift 14s ease-in-out infinite alternate}
+.b1{width:420px;height:420px;background:var(--c1);left:-120px;top:-80px}
+.b2{width:380px;height:380px;background:var(--c3);right:-80px;top:40px;animation-delay:-4s}
+.b3{width:300px;height:300px;background:var(--c4);right:30%;bottom:-140px;animation-delay:-8s;opacity:.4}
+.b4{width:260px;height:260px;background:var(--c2);left:35%;top:30%;opacity:.3;animation-delay:-2s}
+@keyframes drift{to{transform:translate(60px,40px) scale(1.15)}}
+.hero h1 .gr,.gtext{background:linear-gradient(90deg,#b8ffdf,#7fe3ff 40%,#d3b8ff 70%,#ffb3d9);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stats{border-top-color:rgba(255,255,255,.18)}
+.stats b{background:linear-gradient(90deg,#b8ffdf,#7fe3ff,#ffc6e6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tag{background:linear-gradient(90deg,#e6f5c8,#c9f3ff)}
+.btn.p{background:linear-gradient(90deg,#e6f5c8,#b8f0ff);color:#00352d;box-shadow:0 8px 24px rgba(0,214,143,.35)}
+.btn.c{background:linear-gradient(90deg,var(--coral),var(--c4));box-shadow:0 8px 20px rgba(255,79,163,.3)}
+.l1 .hb{background:linear-gradient(120deg,var(--c1),var(--c2) 50%,var(--c3))}
+.l1 .rw i:nth-child(1){background:linear-gradient(135deg,#ffe3f0,#ffc2df)}.l1 .rw i:nth-child(2){background:linear-gradient(135deg,#e3f4ff,#bfe6ff)}.l1 .rw i:nth-child(3){background:linear-gradient(135deg,#fff2d6,#ffe0a3)}
+.l2{background:linear-gradient(160deg,#1b1f4a,#3a1d6e);border:1px solid rgba(255,255,255,.15)}
+.l2 .ln.a{background:linear-gradient(90deg,var(--c1),var(--c2))}
+.l3{background:linear-gradient(150deg,#e6f5c8,#b8f0ff)}
+.l3 .bars i{background:linear-gradient(var(--c3),var(--c2))}
+.l4{background:linear-gradient(90deg,var(--coral),var(--c4))}
+.orb{position:absolute;border-radius:50%;transform-style:preserve-3d}
+.o1{width:70px;height:70px;left:-70px;top:30px;background:radial-gradient(circle at 30% 30%,#fff,var(--c5) 35%,#c46a00 100%);transform:translateZ(120px);box-shadow:0 20px 40px rgba(0,0,0,.35)}
+.o2{width:46px;height:46px;right:-90px;bottom:60px;background:radial-gradient(circle at 30% 30%,#fff,var(--c4) 40%,#8a0a4c);transform:translateZ(60px)}
+.o3{width:34px;height:34px;left:42%;top:-70px;background:radial-gradient(circle at 30% 30%,#fff,var(--c2) 40%,#004f85);transform:translateZ(170px)}
+.torus{position:absolute;width:90px;height:90px;right:-60px;top:120px;border-radius:50%;border:12px solid transparent;background:conic-gradient(from 0deg,var(--c1),var(--c2),var(--c3),var(--c4),var(--c5),var(--c1)) border-box;-webkit-mask:linear-gradient(#000 0 0) padding-box exclude,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) padding-box exclude,linear-gradient(#000 0 0);transform:translateZ(200px) rotateX(60deg);animation:tor 8s linear infinite}
+@keyframes tor{to{transform:translateZ(200px) rotateX(60deg) rotateZ(360deg)}}
+/* section colour washes */
+#services{background:radial-gradient(600px 300px at 0% 0%,color-mix(in srgb,var(--c2) 14%,transparent),transparent),radial-gradient(600px 300px at 100% 100%,color-mix(in srgb,var(--c4) 12%,transparent),transparent),var(--bg)}
+.alt{background:radial-gradient(700px 360px at 100% 0%,color-mix(in srgb,var(--c3) 13%,transparent),transparent),radial-gradient(700px 360px at 0% 100%,color-mix(in srgb,var(--c1) 13%,transparent),transparent),var(--card)}
+#work{background:radial-gradient(800px 400px at 50% 0%,color-mix(in srgb,var(--c5) 12%,transparent),transparent),var(--bg)}
+#process{background:radial-gradient(700px 360px at 0% 50%,color-mix(in srgb,var(--c4) 10%,transparent),transparent),var(--bg)}
+/* glossy 3D cards */
+.card{position:relative;overflow:hidden;transform-style:preserve-3d}
+.card::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.35) 45%,transparent 60%);transform:translateX(-120%);transition:transform .7s;pointer-events:none}
+.card:hover::after{transform:translateX(120%)}
+.card .ic,.card h3{transform:translateZ(30px)}
+#svcG .card{border-top:4px solid var(--k)}
+#svcG .card:nth-child(1){--k:var(--c1)}#svcG .card:nth-child(2){--k:var(--c2)}#svcG .card:nth-child(3){--k:var(--c3)}#svcG .card:nth-child(4){--k:var(--c4)}#svcG .card:nth-child(5){--k:var(--c5)}#svcG .card:nth-child(6){--k:#25d366}
+#svcG .ic{background:linear-gradient(135deg,var(--k),color-mix(in srgb,var(--k) 55%,#000));box-shadow:0 10px 22px color-mix(in srgb,var(--k) 45%,transparent)}
+#svcG .ic svg{stroke:#fff}
+.chip{border:1px solid transparent;background:linear-gradient(var(--bg),var(--bg)) padding-box,linear-gradient(135deg,var(--c1),var(--c2),var(--c3),var(--c4)) border-box;transition:transform .2s}
+.chip:hover{transform:translateY(-3px) rotateX(10deg)}
+.pricebox{background:linear-gradient(145deg,#00463c,#0b3f6e 55%,#3a1d6e);box-shadow:0 30px 60px rgba(30,20,90,.35)}
+.pricebox::before{content:"";position:absolute;width:260px;height:260px;right:-90px;top:-90px;border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.5),var(--c4) 30%,transparent 70%);opacity:.5}
+.pricebox .amt{background:linear-gradient(90deg,#e6f5c8,#7fe3ff,#ffc6e6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.dark{background:linear-gradient(135deg,#00352d,#00463c 40%,#16306e 100%)}
+.flow div{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.14);backdrop-filter:blur(6px)}
+.flow div:nth-child(1) b{background:var(--c1)}.flow div:nth-child(2) b{background:var(--c2)}.flow div:nth-child(3) b{background:#a996ff}.flow div:nth-child(4) b{background:var(--c4);color:#fff}.flow div:nth-child(5) b{background:var(--c5)}
+.plan:nth-child(1) .hd{background:linear-gradient(120deg,#00463c,#00a37a 60%,#00b4ff)}
+.plan:nth-child(2) .hd{background:linear-gradient(120deg,#3a1d6e,#7c5cff 55%,#ff4fa3)}
+.plan{box-shadow:0 20px 50px rgba(30,30,80,.12)}
+.best{background:linear-gradient(90deg,color-mix(in srgb,var(--c1) 22%,transparent),color-mix(in srgb,var(--c2) 18%,transparent))}
+.plan:nth-child(2) .best{background:linear-gradient(90deg,color-mix(in srgb,var(--c3) 22%,transparent),color-mix(in srgb,var(--c4) 18%,transparent))}
+.steps .card:nth-child(1)::before{background:var(--c1);color:#003}.steps .card:nth-child(2)::before{background:var(--c2);color:#003}.steps .card:nth-child(3)::before{background:var(--c3);color:#fff}.steps .card:nth-child(4)::before{background:var(--c4);color:#fff}
+footer{background:linear-gradient(135deg,#002d26,#14204f 70%,#2a1450)}
+.cbox{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.15);backdrop-filter:blur(8px)}
+.demo{box-shadow:0 30px 60px rgba(30,20,80,.22)}
+/* 3D scroll reveal */
+.rv{opacity:0;transform:perspective(1000px) rotateX(22deg) translateY(50px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.float,.ring,.cube,.blob,.torus{animation:none}.tilt,.stack3d,.btn{transition:none}html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}}
 </style>
 </head>
 <body>
@@ -188,10 +250,11 @@ footer{background:#002d26;color:#cfe6dc}
 </div></nav>
 
 <header class="hero band" id="top">
+<i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i><i class="blob b4"></i>
 <div class="wrap">
 <div>
 <span class="tag">Websites · CRM · Leads · Automation</span>
-<h1>We build the website, bring the leads, and give you the system to close them</h1>
+<h1>We build the website, bring the leads, and give you <span class="gr">the system to close them</span></h1>
 <p>Custom-coded websites with your own admin panel, a CRM made for Indian sales teams, and ads, SEO and automation that turn visitors into customers. One partner for your whole growth journey.</p>
 <div class="cta"><a class="btn p" href="https://wa.me/918126378545">Get a free consultation</a><a class="btn s" href="#pricing">See pricing</a></div>
 </div>
@@ -201,6 +264,7 @@ footer{background:#002d26;color:#cfe6dc}
 <div class="layer l2 float">Admin panel<div class="ln a"></div><div class="ln b"></div><div class="ln"></div><div class="ln b"></div></div>
 <div class="layer l3 float" style="animation-delay:-2s">Leads this week<div class="bars"><i style="height:35%"></i><i style="height:55%"></i><i style="height:45%"></i><i style="height:75%"></i><i style="height:100%"></i></div></div>
 <div class="layer l4 float" style="animation-delay:-4s">New lead ✓</div>
+<i class="orb o1 float" style="animation-delay:-1s"></i><i class="orb o2 float" style="animation-delay:-3s"></i><i class="orb o3 float" style="animation-delay:-5s"></i><i class="torus"></i>
 </div>
 </div>
 </div>
@@ -385,6 +449,12 @@ const faq=[["How long does a website take?","Most business websites go live in 7
 document.getElementById('faqG').innerHTML=faq.map(f=>`<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join('');
 const win=document.getElementById('win');let w='';for(let r=0;r<9;r++)for(let c=0;c<3;c++)w+=`<rect x="${52+c*26}" y="${56+r*20}" width="14" height="10" rx="1"/>`;for(let r=0;r<6;r++)for(let c=0;c<3;c++)w+=`<rect x="${180+c*22}" y="${104+r*20}" width="12" height="10" rx="1" opacity="${(r+c)%3?1:.4}"/>`;win.innerHTML=w;
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const rvEls=document.querySelectorAll('.band:not(.hero) h2, .band:not(.hero) .lede, .card, .demo, .plan, .pricebox, .flow div, .chip, details');
+if(!reduce&&'IntersectionObserver' in window){
+rvEls.forEach((el,i)=>{el.classList.add('rv');el.style.transitionDelay=((i%4)*80)+'ms'});
+const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){const t=e.target;t.classList.add('in');io.unobserve(t);setTimeout(()=>{t.classList.remove('rv','in');t.style.transitionDelay=''},1300)}},{threshold:.12});
+rvEls.forEach(el=>io.observe(el));
+setTimeout(()=>rvEls.forEach(el=>el.classList.add('in')),6000);}
 if(!reduce&&matchMedia('(hover: hover)').matches){
 for(const el of document.querySelectorAll('.tilt')){
 el.addEventListener('mousemove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform=`perspective(900px) rotateY(${x*8}deg) rotateX(${-y*8}deg) translateY(-4px)`});
